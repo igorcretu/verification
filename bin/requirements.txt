@@ -14,3 +14,4 @@ matplotlib==3.10.3
 
 # randShow, PyUVMTBViewer requirements
 PyQt5>=5.15.10
+
