@@ -1,4 +1,3 @@
-# ruff: noqa: I001
 """ SSDT Agent.
 
 - Provides protocol specific tasks to generate transactions, check the results and perform coverage.

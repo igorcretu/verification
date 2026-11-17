@@ -1,4 +1,3 @@
-# ruff: noqa: T201
 """ SSDT interface asserations wrapper"""
 
 import cocotb

@@ -1,4 +1,3 @@
-# ruff: noqa: E402, I001
 """Source files for SSDT UVC"""
 __all__ = []
 from .src.uvc_ssdt_agent import uvc_ssdt_agent

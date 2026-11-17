@@ -56,4 +56,3 @@ __all__ += [
     "SequenceItemOverride",
     "sdt_change_width",
 ]
-

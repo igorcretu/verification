@@ -30,9 +30,6 @@ class cl_sdt_base_driver(uvm_driver):
         # Get the configuration object
         self.cfg = ConfigDB().get(self, "", "cfg")
 
-        self.rd_data_queue = ConfigDB().get(self, '' , 'rd_data_queue')
-        self.wr_data_queue = ConfigDB().get(self, '' , 'wr_data_queue')
-
         # Get the virtual interface from the configuration object
         self.vif = self.cfg.vif
 

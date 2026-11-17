@@ -16,12 +16,6 @@ class cl_sdt_producer_driver(cl_sdt_base_driver):
         self.vif.addr.value    = LogicArray("X" * self.cfg.ADDR_WIDTH)
         self.vif.wr_data.value = LogicArray("X" * self.cfg.DATA_WIDTH)
 
-    async def flushing_queue(self):
-        self.logger.debug("Producer flushing queue")
-        # Flushing data queue
-        while not self.wr_data_queue.empty():
-            self.wr_data_queue.get_nowait()
-
     async def drive_pins(self):
         # If unaligned to clock wait for clocking event
         await self.ev_last_clock.wait()
@@ -31,9 +25,6 @@ class cl_sdt_producer_driver(cl_sdt_base_driver):
             self.vif.wr.value      = 1
             self.vif.addr.value    = self.req.addr
             self.vif.wr_data.value = self.req.data
-
-            # Put wr_data in data queue
-            self.wr_data_queue.put_nowait(self.req.data)
 
         elif self.req.access == AccessType.RD:
             self.vif.rd.value     = 1
@@ -52,8 +43,6 @@ class cl_sdt_producer_driver(cl_sdt_base_driver):
         if self.req.access == AccessType.RD:
             self.req.data = int(self.vif.rd_data.value)
             self.rsp.data = int(self.vif.rd_data.value)
-
-            self.rd_data_queue.put_nowait(int(self.vif.rd_data.value))
 
         # Set interface back to idle values
         await self.drive_reset()

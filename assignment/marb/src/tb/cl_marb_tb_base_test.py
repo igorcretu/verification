@@ -130,8 +130,6 @@ class cl_marb_tb_base_test(uvm_test):
         self.logger.info("clock started")
         await self.trigger_reset()
 
-        # Start SDT IF assertions chekers for producers and consumer
-
         self.logger.info("End run_phase() -> MARB base test")
 
     async def start_clock(self):
