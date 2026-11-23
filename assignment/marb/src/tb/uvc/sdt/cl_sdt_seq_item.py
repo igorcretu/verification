@@ -8,7 +8,7 @@ from pyuvm import uvm_sequence_item
 class cl_sdt_seq_item(uvm_sequence_item):
     """Common base sequence item for the SDT agent"""
 
-    def __init__(self, name = "sdt_item", addr_width=1, data_width=1):
+    def __init__(self, name = "sdt_item", addr_width=8, data_width=8):
         uvm_sequence_item.__init__(self, name)
 
         #  Configuration settings

@@ -22,7 +22,7 @@ class SequenceItemOverride(Enum):
     DEFAULT      = 0
     USER_DEFINED = 1
 
-def sdt_change_width(addr_width = 1, data_width = 1):
+def sdt_change_width(addr_width, data_width):
     """ Method that retuns a class definition which can be used by the UVM Factory to override the base sequence item class.
     The new class definition assures that the agent is using the correct WIDTH (from the configuration object)."""
 
