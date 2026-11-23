@@ -15,9 +15,9 @@ class cl_sdt_config(uvm_object):
         # General configuration
         #############################
 
-        # Configuration knob for controlling the interface widths, default: 1
-        self.ADDR_WIDTH = 1
-        self.DATA_WIDTH = 1
+        # Configuration knob for controlling the interface widths, default: 8
+        self.ADDR_WIDTH = 8
+        self.DATA_WIDTH = 8
 
         # Setting agent as ACTIVE or PASSIVE
         self.is_active = uvm_active_passive_enum.UVM_ACTIVE
