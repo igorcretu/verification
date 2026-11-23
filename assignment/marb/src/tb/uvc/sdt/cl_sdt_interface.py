@@ -16,8 +16,8 @@ class cl_sdt_interface:
         self.rd_data    = None
         self.ack        = None
 
-        self.ADDR_WIDTH = None
-        self.DATA_WIDTH = None
+        self.ADDR_WIDTH = 8
+        self.DATA_WIDTH = 8
 
     def connect(self, rd_signal, wr_signal, addr_signal, wr_data_signal, rd_data_signal, ack_signal):
         """Connecting the signals to the interface"""
@@ -32,6 +32,6 @@ class cl_sdt_interface:
             msg = "SDT CFG WIDTH parameters not set"
             raise UVMFatalError(msg)
 
-    def set_width_values(self, ADDR_WIDTH = 1, DATA_WIDTH = 1):
+    def set_width_values(self, ADDR_WIDTH, DATA_WIDTH):
         self.ADDR_WIDTH = ADDR_WIDTH
         self.DATA_WIDTH = DATA_WIDTH
