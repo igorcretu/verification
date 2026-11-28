@@ -68,10 +68,8 @@ class cl_marb_tb_virtual_sequencer(uvm_sequencer):
                      ((mode << 1) & CTRL_REG_MODE_MASK)
 
         apb_seq = cl_apb_single_seq("write_ctrl_reg")
-        apb_seq.s_item = cl_apb_seq_item(
+        apb_seq.s_item = cl_apb_seq_item.create(
             name       = "write_ctrl_reg.apb_item",
-            addr_width = self.cfg.apb_cfg.ADDR_WIDTH,
-            data_width = self.cfg.apb_cfg.DATA_WIDTH,
         )
         apb_seq.s_item.op = OpType.WR
         apb_seq.s_item.addr = CTRL_REG_ADDR
@@ -92,10 +90,8 @@ class cl_marb_tb_virtual_sequencer(uvm_sequencer):
             LogicArray: CTRL register value.
         """
         apb_seq = cl_apb_single_seq("read_ctrl_reg")
-        apb_seq.s_item = cl_apb_seq_item(
+        apb_seq.s_item = cl_apb_seq_item.create(
             name       = "read_ctrl_reg.apb_item",
-            addr_width = self.cfg.apb_cfg.ADDR_WIDTH,
-            data_width = self.cfg.apb_cfg.DATA_WIDTH,
         )
         apb_seq.s_item.op   = OpType.RD
         apb_seq.s_item.addr = CTRL_REG_ADDR
@@ -120,10 +116,8 @@ class cl_marb_tb_virtual_sequencer(uvm_sequencer):
                       ((prio1 & DPRIO_FIELD_MASK) << DPRIO_FIELD_WIDTH) | \
                       ((prio2 & DPRIO_FIELD_MASK) << 2*DPRIO_FIELD_WIDTH)
         apb_seq = cl_apb_single_seq("write_dprio_reg")
-        apb_seq.s_item = cl_apb_seq_item(
+        apb_seq.s_item = cl_apb_seq_item.create(
             name       = "write_dprio_reg.apb_item",
-            addr_width = self.cfg.apb_cfg.ADDR_WIDTH,
-            data_width = self.cfg.apb_cfg.DATA_WIDTH,
         )
         apb_seq.s_item.op   = OpType.WR
         apb_seq.s_item.addr = DPRIO_REG_ADDR
@@ -145,10 +139,8 @@ class cl_marb_tb_virtual_sequencer(uvm_sequencer):
             LogicArray: DPRIO register value.
         """
         apb_seq = cl_apb_single_seq("read_dprio_reg")
-        apb_seq.s_item = cl_apb_seq_item(
+        apb_seq.s_item = cl_apb_seq_item.create(
             name       = "read_dprio_reg.apb_item",
-            addr_width = self.cfg.apb_cfg.ADDR_WIDTH,
-            data_width = self.cfg.apb_cfg.DATA_WIDTH,
         )
         apb_seq.s_item.op   = OpType.RD
         apb_seq.s_item.addr = DPRIO_REG_ADDR

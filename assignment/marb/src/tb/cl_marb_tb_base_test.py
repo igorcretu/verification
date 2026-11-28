@@ -61,7 +61,6 @@ class cl_marb_tb_base_test(uvm_test):
 
         # APB agent configuration
         self.cfg.apb_cfg.driver                      = apb.DriverType.PRODUCER
-        self.cfg.apb_cfg.seq_item_override           = apb.SequenceItemOverride.USER_DEFINED
         self.cfg.apb_cfg.enable_masked_data          = False
         self.cfg.apb_cfg.active_low_reset            = False
         self.cfg.apb_cfg.enable_write_strobe             = False

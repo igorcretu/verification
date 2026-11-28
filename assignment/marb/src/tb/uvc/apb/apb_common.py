@@ -1,7 +1,7 @@
 from enum import Enum, IntEnum
 
-DEFAULT_ADDR_WIDTH = 8
-DEFAULT_DATA_WIDTH = 8
+DEFAULT_ADDR_WIDTH = 32
+DEFAULT_DATA_WIDTH = 32
 class DriverType(Enum):
     """ Type of driver: not set (NOT_SET), producer (PRODUCER) or consumer (CONSUMER)"""
     NOT_SET  = 0
