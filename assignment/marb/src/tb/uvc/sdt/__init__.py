@@ -44,6 +44,8 @@ __all__ += [
 ]
 from .cl_sdt_sequencer import cl_sdt_sequencer
 __all__ += ["cl_sdt_sequencer"]
+from .sdt_if_assertions import if_sdt_assert_check
+__all__ += ["if_sdt_assert_check"]
 from .sdt_common import (
     AccessType,
     DriverType,

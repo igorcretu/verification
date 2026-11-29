@@ -9,11 +9,14 @@ from cocotb.clock import Clock
 from cocotb.triggers import ClockCycles
 from pyuvm import ConfigDB, uvm_report_object, uvm_root, uvm_test
 
+from cl_marb_coverage import cl_marb_param_coverage
 from cl_marb_tb_config import cl_marb_tb_config
 from cl_marb_tb_env import cl_marb_tb_env
 
 from uvc import apb
 from uvc.apb import cl_apb_interface
+from uvc.sdt import cl_sdt_interface
+from uvc.ssdt import cl_ssdt_interface
 
 _LOG_LEVELS = ["DEBUG", "CRITICAL", "ERROR", "WARNING", "INFO", "NOTSET", "NullHandler"]
 
@@ -37,14 +40,21 @@ class cl_marb_tb_base_test(uvm_test):
         self.dut = cocotb.top
 
 
+        # SDT interfaces for the three client interfaces (producers) and the memory interface (consumer)
+        self.sdt_cif_ifs = []
+        self.sdt_mif_if = None
+
         # Interface for CRC SSDT
-        self.ssdt_cons_if = None
+        self.ssdt_crc_if = None
 
         # APB configuration interface
         self.apb_if = None
 
         # Configuration object handler
         self.cfg = None
+
+        # Coverage of the DUT parameters
+        self.param_coverage = None
 
         # TB environment handler
         self.marb_tb_env = None
@@ -87,6 +97,55 @@ class cl_marb_tb_base_test(uvm_test):
         )
 
 
+        # The widths of the SDT interfaces are given by the DUT parameters
+        try:
+            addr_width = int(self.dut.ADDR_WIDTH.value)
+            data_width = int(self.dut.DATA_WIDTH.value)
+        except AttributeError:
+            addr_width, data_width = self.cfg.addr_width, self.cfg.data_width
+            self.logger.warning(f"Could not read ADDR_WIDTH/DATA_WIDTH of the DUT, using {addr_width}/{data_width}")
+        self.cfg.set_widths(addr_width = addr_width, data_width = data_width)
+        self.logger.info(f"DUT parameters: ADDR_WIDTH = {addr_width}, DATA_WIDTH = {data_width}")
+
+        # Coverage of the DUT parameters
+        self.param_coverage = cl_marb_param_coverage("param_covergroup")
+        self.param_coverage.sample(addr_width, data_width)
+
+        # SDT interfaces
+        self.sdt_cif_ifs = []
+        for idx, cif_cfg in enumerate(self.cfg.cif_cfgs):
+            cif_if = cl_sdt_interface(
+                clk_signal = self.dut.clk,
+                rst_signal = self.dut.rst,
+                name       = f"sdt_cif{idx}_if",
+            )
+            cif_if.set_width_values(
+                ADDR_WIDTH = cif_cfg.ADDR_WIDTH,
+                DATA_WIDTH = cif_cfg.DATA_WIDTH,
+            )
+            cif_cfg.vif = cif_if
+            self.sdt_cif_ifs.append(cif_if)
+
+        self.sdt_mif_if = cl_sdt_interface(
+            clk_signal = self.dut.clk,
+            rst_signal = self.dut.rst,
+            name       = "sdt_mif_if",
+        )
+        self.sdt_mif_if.set_width_values(
+            ADDR_WIDTH = self.cfg.sdt_mif_cfg.ADDR_WIDTH,
+            DATA_WIDTH = self.cfg.sdt_mif_cfg.DATA_WIDTH,
+        )
+        self.cfg.sdt_mif_cfg.vif = self.sdt_mif_if
+
+        # sSDT interface for the CRC
+        self.ssdt_crc_if = cl_ssdt_interface(
+            name       = "ssdt_crc_if",
+            clk_signal = self.dut.clk,
+            rst_signal = self.dut.rst,
+        )
+        self.cfg.ssdt_crc_cfg.vif = self.ssdt_crc_if
+
+
         # Instantiate environment
         ConfigDB().set(
             context    = self,
@@ -117,6 +176,33 @@ class cl_marb_tb_base_test(uvm_test):
             rdata_signal  = self.dut.conf_rdata,
             ready_signal  = self.dut.conf_ready,
             slverr_signal = self.dut.conf_slverr,
+        )
+
+        # Client interfaces, the DUT ports are named c0_*, c1_* and c2_*
+        for idx, cif_if in enumerate(self.sdt_cif_ifs):
+            cif_if.connect(
+                rd_signal      = getattr(self.dut, f"c{idx}_rd"),
+                wr_signal      = getattr(self.dut, f"c{idx}_wr"),
+                addr_signal    = getattr(self.dut, f"c{idx}_addr"),
+                wr_data_signal = getattr(self.dut, f"c{idx}_wr_data"),
+                rd_data_signal = getattr(self.dut, f"c{idx}_rd_data"),
+                ack_signal     = getattr(self.dut, f"c{idx}_ack"),
+            )
+
+        # Memory interface
+        self.sdt_mif_if.connect(
+            rd_signal      = self.dut.m_rd,
+            wr_signal      = self.dut.m_wr,
+            addr_signal    = self.dut.m_addr,
+            wr_data_signal = self.dut.m_wr_data,
+            rd_data_signal = self.dut.m_rd_data,
+            ack_signal     = self.dut.m_ack,
+        )
+
+        # CRC interface
+        self.ssdt_crc_if.connect(
+            valid_signal = self.dut.crc_valid,
+            data_signal  = self.dut.crc_data,
         )
 
         self.logger.info("End connect_phase() -> MARB base test")

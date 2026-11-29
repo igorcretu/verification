@@ -51,6 +51,12 @@ class cl_marb_scb(uvm_scoreboard):
             ref_item      = await self.ref_fifo.get()
 
             # Compare the items
+            if consumer_item == ref_item:
+                self.succes += 1
+                self.logger.debug(f"Match: {consumer_item}")
+            else:
+                self.failure += 1
+                self.logger.error(f"Mismatch: DUT {consumer_item}, expected {ref_item}")
 
         self.logger.info("End run_phase() -> Scoreboard")
 
