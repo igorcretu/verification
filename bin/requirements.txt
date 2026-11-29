@@ -5,7 +5,7 @@ pyvsc == 0.8.8.*
 PyBoolector==3.2.4.20240823.1
 cocotb-coverage == 1.1.0
 constrainedrandom == 1.1.2
-pytest == 8.1
+pytest == 9.0.3
 
 # Visualise coverage
 pyucis==0.1.5
