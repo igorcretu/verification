@@ -1,0 +1,17 @@
+# Python dependencies to run sat_filter and marb TBs
+cocotb == 2.0.0
+pyuvm == 4.0.1
+pyvsc == 0.8.8.*
+PyBoolector==3.2.4.20240823.1
+cocotb-coverage == 1.1.0
+constrainedrandom == 1.1.2
+pytest == 8.1
+
+# Visualise coverage
+pyucis==0.1.5
+pyucis-viewer==0.0.4.*
+matplotlib==3.10.3
+
+# randShow, PyUVMTBViewer requirements
+PyQt5>=5.15.10
+

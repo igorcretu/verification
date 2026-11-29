@@ -1,0 +1,8 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1795960144" />
+    <testcase name="cl_marb_dyn_default_prio_demo" classname="tests.cl_marb_dyn_default_prio_demo" file="/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py" lineno="11" time="0.1414508819580078" sim_time_ns="70.0" ratio_time="494.8714283787975">
+      <failure error_type="ValueError" error_msg="Can't convert LogicArray to int: it contains non-0/1 values" />
+    </testcase>
+  </testsuite>
+</testsuites>

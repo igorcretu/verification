@@ -1,0 +1,6 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1795960015" />
+    <testcase name="cl_marb_pending_test" classname="tests.cl_marb_pending_test" file="/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py" lineno="9" time="0.35210323333740234" sim_time_ns="336.0" ratio_time="954.2655908474107" />
+  </testsuite>
+</testsuites>

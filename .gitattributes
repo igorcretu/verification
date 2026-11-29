@@ -1,0 +1,7 @@
+# Shell scripts, Makefiles and python must keep LF line endings, also in a Windows checkout
+*.sh text eol=lf
+*.me text eol=lf
+Makefile text eol=lf
+*.py text eol=lf
+*.sv text eol=lf
+*.csv text eol=lf

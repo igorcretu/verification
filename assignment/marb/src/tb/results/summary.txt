@@ -1,0 +1,21 @@
+minimal                            PASS     expected pass  -> ok
+prio_sweep                         PASS     expected pass  -> ok
+pending                            PASS     expected pass  -> ok
+sdt_checker                        PASS     expected pass  -> ok
+random                             PASS     expected pass  -> ok
+random_long                        PASS     expected pass  -> ok
+random_small                       PASS     expected pass  -> ok
+random_medium                      PASS     expected pass  -> ok
+random_large                       PASS     expected pass  -> ok
+params_4_4                         PASS     expected pass  -> ok
+params_4_8                         PASS     expected pass  -> ok
+params_4_16                        PASS     expected pass  -> ok
+params_8_4                         PASS     expected pass  -> ok
+params_8_8                         PASS     expected pass  -> ok
+params_8_16                        PASS     expected pass  -> ok
+params_12_4                        PASS     expected pass  -> ok
+params_12_8                        PASS     expected pass  -> ok
+params_12_16                       PASS     expected pass  -> ok
+dyn_default_prio                   FAIL     expected fail  -> ok (expected failure)
+zero_prio_demo                     FAIL     expected fail  -> ok (expected failure)
+merged coverage: results/merged_cov.xml (view: pyucis-viewer results/merged_cov.xml)

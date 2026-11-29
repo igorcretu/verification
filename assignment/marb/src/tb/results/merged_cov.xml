@@ -1,0 +1,1804 @@
+<UCIS xmlns:ucis="http://www.w3.org/2001/XMLSchema-instance" writtenBy="student" writtenTime="2026-11-29T00:00:00" ucisVersion="1.0">
+  <sourceFiles fileName="__null__file__" id="1"/>
+  <historyNodes historyNodeId="0" logicalName="dummy" physicalName="dummy" kind="dummy" testStatus="true" simtime="0" timeunit="0" runCwd="" cpuTime="0" seed="0" cmd="" args="" date="2026-11-29T13:49:08" userName="dummy" toolCategory="unknown" ucisVersion="1.0" vendorId="unknown" vendorTool="PyUCIS" vendorToolVersion="unknown"/>
+  <instanceCoverages name="cg_inst" key="0" instanceId="0" moduleName="du">
+    <id file="1" line="1" inlineCount="1"/>
+    <covergroupCoverage>
+      <cgInstance name="param_covergroup" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_marb_param" moduleName="covergroup_marb_param">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="cp_addr_width" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="small" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="3"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="default" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="12"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="large" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="3"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="cp_data_width" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="small" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="3"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="default" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="12"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="large" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="3"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <cross name="cross_widths" key="0">
+          <options weight="1" goal="100" at_least="1"/>
+          <crossExpr>cp_addr_width</crossExpr>
+          <crossExpr>cp_data_width</crossExpr>
+          <crossBin name="&lt;small,small&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="1"/>
+          </crossBin>
+          <crossBin name="&lt;small,default&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="1"/>
+          </crossBin>
+          <crossBin name="&lt;small,large&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="1"/>
+          </crossBin>
+          <crossBin name="&lt;default,small&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="1"/>
+          </crossBin>
+          <crossBin name="&lt;default,default&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="10"/>
+          </crossBin>
+          <crossBin name="&lt;default,large&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="1"/>
+          </crossBin>
+          <crossBin name="&lt;large,small&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="1"/>
+          </crossBin>
+          <crossBin name="&lt;large,default&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="1"/>
+          </crossBin>
+          <crossBin name="&lt;large,large&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="1"/>
+          </crossBin>
+        </cross>
+      </cgInstance>
+    </covergroupCoverage>
+    <covergroupCoverage>
+      <cgInstance name="uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_kind" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_trans_kind" moduleName="covergroup_trans_kind">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="trans_op" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="RD" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="398"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="WR" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="629"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="trans_slverr" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="NO_ERROR" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="ERROR" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="trans_addr" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="trans_addr[0]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_addr[1]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_addr[2]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_addr[3]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_addr[4]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_addr[5]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_addr[6]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_addr[7]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <cross name="cross_op_addr" key="0">
+          <options weight="1" goal="100" at_least="1"/>
+          <crossExpr>trans_op</crossExpr>
+          <crossExpr>trans_addr</crossExpr>
+          <crossBin name="&lt;RD,trans_addr[0]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;RD,trans_addr[1]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;RD,trans_addr[2]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;RD,trans_addr[3]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;RD,trans_addr[4]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;RD,trans_addr[5]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;RD,trans_addr[6]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;RD,trans_addr[7]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;WR,trans_addr[0]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;WR,trans_addr[1]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;WR,trans_addr[2]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;WR,trans_addr[3]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;WR,trans_addr[4]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;WR,trans_addr[5]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;WR,trans_addr[6]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;WR,trans_addr[7]&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+        </cross>
+        <cross name="cross_op_slverr" key="0">
+          <options weight="1" goal="100" at_least="1"/>
+          <crossExpr>trans_op</crossExpr>
+          <crossExpr>trans_slverr</crossExpr>
+          <crossBin name="&lt;RD,NO_ERROR&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;RD,ERROR&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;WR,NO_ERROR&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;WR,ERROR&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+        </cross>
+      </cgInstance>
+    </covergroupCoverage>
+    <covergroupCoverage>
+      <cgInstance name="uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_data" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_trans_data" moduleName="covergroup_trans_data">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="trans_bitno" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="trans_bitno[0]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[1]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[2]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[3]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[4]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[5]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[6]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[7]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[8]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[9]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[10]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[11]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[12]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[13]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[14]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[15]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[16]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[17]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[18]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[19]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[20]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[21]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[22]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[23]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[24]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[25]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[26]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[27]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[28]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[29]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[30]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="trans_bitno[31]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1027"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="trans_data" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="ZERO" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="27144"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="ONE" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="5720"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="trans_data_type" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="RD" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="12736"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="WR" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="20128"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <cross name="cross_data_bits_type" key="0">
+          <options weight="1" goal="100" at_least="1"/>
+          <crossExpr>trans_bitno</crossExpr>
+          <crossExpr>trans_data_type</crossExpr>
+          <crossExpr>trans_data</crossExpr>
+          <crossBin name="&lt;trans_bitno[0],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="122"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[0],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="276"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[0],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="354"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[0],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="275"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[1],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="188"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[1],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="210"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[1],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="293"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[1],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="336"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[2],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="308"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[2],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="90"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[2],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="540"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[2],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="89"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[3],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="296"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[3],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="102"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[3],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="529"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[3],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="100"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[4],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="314"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[4],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="84"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[4],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="546"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[4],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="83"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[5],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="315"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[5],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="83"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[5],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="548"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[5],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="81"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[6],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="305"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[6],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="93"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[6],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="537"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[6],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="92"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[7],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="310"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[7],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="88"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[7],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="542"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[7],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="87"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[8],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="293"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[8],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="105"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[8],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="524"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[8],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="105"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[9],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="280"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[9],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="118"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[9],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="513"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[9],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="116"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[10],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="281"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[10],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="117"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[10],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="513"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[10],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="116"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[11],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="286"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[11],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="112"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[11],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="518"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[11],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="111"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[12],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="285"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[12],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="113"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[12],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="516"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[12],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="113"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[13],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="285"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[13],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="113"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[13],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="516"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[13],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="113"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[14],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="282"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[14],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="116"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[14],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="514"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[14],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="115"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[15],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="283"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[15],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="115"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[15],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="514"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[15],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="115"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[16],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="294"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[16],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="104"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[16],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="525"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[16],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="104"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[17],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="281"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[17],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="117"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[17],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="514"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[17],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="115"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[18],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="284"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[18],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="114"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[18],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="516"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[18],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="113"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[19],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="290"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[19],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="108"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[19],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="523"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[19],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="106"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[20],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="282"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[20],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="116"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[20],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="515"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[20],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="114"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[21],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="290"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[21],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="108"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[21],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="521"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[21],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="108"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[22],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="297"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[22],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="101"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[22],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="529"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[22],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="100"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[23],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="293"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[23],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="105"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[23],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="524"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[23],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="105"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[24],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[24],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[24],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[24],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[25],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[25],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[25],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[25],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[26],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[26],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[26],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[26],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[27],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[27],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[27],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[27],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[28],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[28],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[28],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[28],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[29],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[29],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[29],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[29],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[30],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[30],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[30],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[30],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[31],RD,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="398"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[31],RD,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[31],WR,ZERO&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="629"/>
+          </crossBin>
+          <crossBin name="&lt;trans_bitno[31],WR,ONE&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+        </cross>
+      </cgInstance>
+    </covergroupCoverage>
+    <covergroupCoverage>
+      <cgInstance name="uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage.cg_fulltrans" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_fulltrans" moduleName="covergroup_fulltrans">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="fulltrans_access" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="RD" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="750"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="WR" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="742"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="fulltrans_addr" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="524"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="med" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="488"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="480"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="fulltrans_data" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="476"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="med" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="516"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="500"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <cross name="fulltrans_cross" key="0">
+          <options weight="1" goal="100" at_least="1"/>
+          <crossExpr>fulltrans_access</crossExpr>
+          <crossExpr>fulltrans_addr</crossExpr>
+          <crossExpr>fulltrans_data</crossExpr>
+          <crossBin name="&lt;RD,low,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="78"/>
+          </crossBin>
+          <crossBin name="&lt;RD,low,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="95"/>
+          </crossBin>
+          <crossBin name="&lt;RD,low,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="86"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="75"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="87"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="91"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="88"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="80"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="70"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="72"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="89"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="104"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="86"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="76"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="73"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="77"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="89"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="76"/>
+          </crossBin>
+        </cross>
+      </cgInstance>
+      <cgInstance name="uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_fulltrans" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_fulltrans" moduleName="covergroup_fulltrans">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="fulltrans_access" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="RD" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="759"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="WR" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="806"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="fulltrans_addr" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="569"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="med" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="489"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="507"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="fulltrans_data" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="507"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="med" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="521"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="537"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <cross name="fulltrans_cross" key="0">
+          <options weight="1" goal="100" at_least="1"/>
+          <crossExpr>fulltrans_access</crossExpr>
+          <crossExpr>fulltrans_addr</crossExpr>
+          <crossExpr>fulltrans_data</crossExpr>
+          <crossBin name="&lt;RD,low,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="84"/>
+          </crossBin>
+          <crossBin name="&lt;RD,low,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="94"/>
+          </crossBin>
+          <crossBin name="&lt;RD,low,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="76"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="72"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="84"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="84"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="92"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="88"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="85"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="99"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="95"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="121"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="80"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="83"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="86"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="80"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="77"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="85"/>
+          </crossBin>
+        </cross>
+      </cgInstance>
+      <cgInstance name="uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage.cg_fulltrans" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_fulltrans" moduleName="covergroup_fulltrans">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="fulltrans_access" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="RD" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="726"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="WR" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="778"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="fulltrans_addr" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="510"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="med" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="490"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="504"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="fulltrans_data" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="523"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="med" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="478"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="503"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <cross name="fulltrans_cross" key="0">
+          <options weight="1" goal="100" at_least="1"/>
+          <crossExpr>fulltrans_access</crossExpr>
+          <crossExpr>fulltrans_addr</crossExpr>
+          <crossExpr>fulltrans_data</crossExpr>
+          <crossBin name="&lt;RD,low,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="107"/>
+          </crossBin>
+          <crossBin name="&lt;RD,low,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="79"/>
+          </crossBin>
+          <crossBin name="&lt;RD,low,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="67"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="77"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="81"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="69"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="83"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="84"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="79"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="92"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="65"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="100"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="81"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="86"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="96"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="83"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="83"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="92"/>
+          </crossBin>
+        </cross>
+      </cgInstance>
+      <cgInstance name="uvm_test_top.marb_tb_env.sdt_mif_agent.coverage.cg_fulltrans" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_fulltrans" moduleName="covergroup_fulltrans">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="fulltrans_access" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="RD" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="2234"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="WR" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="2326"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="fulltrans_addr" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1602"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="med" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1467"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1491"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="fulltrans_data" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1505"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="med" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1515"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1540"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <cross name="fulltrans_cross" key="0">
+          <options weight="1" goal="100" at_least="1"/>
+          <crossExpr>fulltrans_access</crossExpr>
+          <crossExpr>fulltrans_addr</crossExpr>
+          <crossExpr>fulltrans_data</crossExpr>
+          <crossBin name="&lt;RD,low,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="268"/>
+          </crossBin>
+          <crossBin name="&lt;RD,low,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="268"/>
+          </crossBin>
+          <crossBin name="&lt;RD,low,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="229"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="224"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="252"/>
+          </crossBin>
+          <crossBin name="&lt;RD,med,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="244"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="263"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="252"/>
+          </crossBin>
+          <crossBin name="&lt;RD,high,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="234"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="263"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="249"/>
+          </crossBin>
+          <crossBin name="&lt;WR,low,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="325"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="247"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="245"/>
+          </crossBin>
+          <crossBin name="&lt;WR,med,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="255"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,low&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="240"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,med&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="249"/>
+          </crossBin>
+          <crossBin name="&lt;WR,high,high&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="253"/>
+          </crossBin>
+        </cross>
+      </cgInstance>
+    </covergroupCoverage>
+    <covergroupCoverage>
+      <cgInstance name="uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage.cg_delays" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_delays" moduleName="covergroup_delays">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="consumer_delay_rdwr1_ack1" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="0" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="[1,5]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1347"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="[6,15]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="127"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="&gt;15" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="10"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+      </cgInstance>
+      <cgInstance name="uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_delays" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_delays" moduleName="covergroup_delays">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="consumer_delay_rdwr1_ack1" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="0" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="[1,5]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1322"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="[6,15]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="226"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="&gt;15" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="16"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+      </cgInstance>
+      <cgInstance name="uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage.cg_delays" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_delays" moduleName="covergroup_delays">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="consumer_delay_rdwr1_ack1" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="0" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="[1,5]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="1208"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="[6,15]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="249"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="&gt;15" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="24"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+      </cgInstance>
+      <cgInstance name="uvm_test_top.marb_tb_env.sdt_mif_agent.coverage.cg_delays" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_delays" moduleName="covergroup_delays">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="consumer_delay_rdwr1_ack1" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="0" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="[1,5]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="4560"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="[6,15]" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="&gt;15" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+      </cgInstance>
+    </covergroupCoverage>
+    <covergroupCoverage>
+      <cgInstance name="uvm_test_top.marb_tb_env.ssdt_crc_agent.coverage.cg_ssdt" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_ssdt" moduleName="covergroup_ssdt">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="cp_data" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="data_0" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="20"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="data_max" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="12"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="data_others" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="4528"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+      </cgInstance>
+    </covergroupCoverage>
+    <covergroupCoverage>
+      <cgInstance name="register_covergroup" key="0">
+        <options weight="1" goal="100" at_least="1" per_instance="true" merge_instances="true"/>
+        <cgId cgName="covergroup_marb_reg" moduleName="covergroup_marb_reg">
+          <cginstSourceId file="1" line="1" inlineCount="1"/>
+          <cgSourceId file="1" line="1" inlineCount="1"/>
+        </cgId>
+        <coverpoint name="cp_enable" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="disabled" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="18"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="enabled" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="181"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="cp_mode" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="static" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="82"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="dynamic" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="99"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="cp_prio0" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="min" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="14"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="28"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="mid" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="33"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="19"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="max" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="5"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="cp_prio1" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="min" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="25"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="mid" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="40"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="18"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="max" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="16"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <coverpoint name="cp_prio2" key="0">
+          <options weight="1" goal="100" at_least="1" auto_bin_max="64" detect_overlap="false"/>
+          <coverpointBin name="min" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="0"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="low" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="31"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="mid" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="38"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="high" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="14"/>
+            </range>
+          </coverpointBin>
+          <coverpointBin name="max" type="bins" key="0">
+            <range from="-1" to="-1">
+              <contents coverageCount="16"/>
+            </range>
+          </coverpointBin>
+        </coverpoint>
+        <cross name="cross_enable_mode" key="0">
+          <options weight="1" goal="100" at_least="1"/>
+          <crossExpr>cp_enable</crossExpr>
+          <crossExpr>cp_mode</crossExpr>
+          <crossBin name="&lt;disabled,static&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;disabled,dynamic&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="0"/>
+          </crossBin>
+          <crossBin name="&lt;enabled,static&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="82"/>
+          </crossBin>
+          <crossBin name="&lt;enabled,dynamic&gt;" key="0" type="default">
+            <index>-1</index>
+            <contents coverageCount="99"/>
+          </crossBin>
+        </cross>
+      </cgInstance>
+    </covergroupCoverage>
+  </instanceCoverages>
+</UCIS>

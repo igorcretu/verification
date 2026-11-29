@@ -1,0 +1,83 @@
+TYPE covergroup_marb_param : 100.000000%
+    CVP cp_addr_width : 100.000000%
+    CVP cp_data_width : 100.000000%
+    CROSS cross_widths : 100.000000%
+    INST param_covergroup : 100.000000%
+        CVP cp_addr_width : 100.000000%
+        CVP cp_data_width : 100.000000%
+        CROSS cross_widths : 100.000000%
+TYPE covergroup_trans_kind : 45.000000%
+    CVP trans_op : 100.000000%
+    CVP trans_slverr : 50.000000%
+    CVP trans_addr : 12.000000%
+    CROSS cross_op_addr : 12.000000%
+    CROSS cross_op_slverr : 50.000000%
+    INST uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_kind : 45.000000%
+        CVP trans_op : 100.000000%
+        CVP trans_slverr : 50.000000%
+        CVP trans_addr : 12.000000%
+        CROSS cross_op_addr : 12.000000%
+        CROSS cross_op_slverr : 50.000000%
+TYPE covergroup_trans_data : 96.880000%
+    CVP trans_bitno : 100.000000%
+    CVP trans_data : 100.000000%
+    CVP trans_data_type : 100.000000%
+    CROSS cross_data_bits_type : 88.000000%
+    INST uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_data : 96.880000%
+        CVP trans_bitno : 100.000000%
+        CVP trans_data : 100.000000%
+        CVP trans_data_type : 100.000000%
+        CROSS cross_data_bits_type : 88.000000%
+TYPE covergroup_fulltrans : 100.000000%
+    CVP fulltrans_access : 100.000000%
+    CVP fulltrans_addr : 100.000000%
+    CVP fulltrans_data : 100.000000%
+    CROSS fulltrans_cross : 100.000000%
+    INST uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage.cg_fulltrans : 100.000000%
+        CVP fulltrans_access : 100.000000%
+        CVP fulltrans_addr : 100.000000%
+        CVP fulltrans_data : 100.000000%
+        CROSS fulltrans_cross : 100.000000%
+    INST uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_fulltrans : 100.000000%
+        CVP fulltrans_access : 100.000000%
+        CVP fulltrans_addr : 100.000000%
+        CVP fulltrans_data : 100.000000%
+        CROSS fulltrans_cross : 100.000000%
+    INST uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage.cg_fulltrans : 100.000000%
+        CVP fulltrans_access : 100.000000%
+        CVP fulltrans_addr : 100.000000%
+        CVP fulltrans_data : 100.000000%
+        CROSS fulltrans_cross : 100.000000%
+    INST uvm_test_top.marb_tb_env.sdt_mif_agent.coverage.cg_fulltrans : 100.000000%
+        CVP fulltrans_access : 100.000000%
+        CVP fulltrans_addr : 100.000000%
+        CVP fulltrans_data : 100.000000%
+        CROSS fulltrans_cross : 100.000000%
+TYPE covergroup_delays : 75.000000%
+    CVP consumer_delay_rdwr1_ack1 : 75.000000%
+    INST uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage.cg_delays : 75.000000%
+        CVP consumer_delay_rdwr1_ack1 : 75.000000%
+    INST uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_delays : 75.000000%
+        CVP consumer_delay_rdwr1_ack1 : 75.000000%
+    INST uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage.cg_delays : 75.000000%
+        CVP consumer_delay_rdwr1_ack1 : 75.000000%
+    INST uvm_test_top.marb_tb_env.sdt_mif_agent.coverage.cg_delays : 25.000000%
+        CVP consumer_delay_rdwr1_ack1 : 25.000000%
+TYPE covergroup_ssdt : 100.000000%
+    CVP cp_data : 100.000000%
+    INST uvm_test_top.marb_tb_env.ssdt_crc_agent.coverage.cg_ssdt : 100.000000%
+        CVP cp_data : 100.000000%
+TYPE covergroup_marb_reg : 85.000000%
+    CVP cp_enable : 100.000000%
+    CVP cp_mode : 100.000000%
+    CVP cp_prio0 : 100.000000%
+    CVP cp_prio1 : 80.000000%
+    CVP cp_prio2 : 80.000000%
+    CROSS cross_enable_mode : 50.000000%
+    INST register_covergroup : 85.000000%
+        CVP cp_enable : 100.000000%
+        CVP cp_mode : 100.000000%
+        CVP cp_prio0 : 100.000000%
+        CVP cp_prio1 : 80.000000%
+        CVP cp_prio2 : 80.000000%
+        CROSS cross_enable_mode : 50.000000%
