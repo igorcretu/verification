@@ -27,7 +27,7 @@ COCOTB_TEST_MODULES=tests.cl_marb_dyn_default_prio_demo COCOTB_TESTCASE= COCOTB_
      -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:93   in _embed_init_python              Using Python 3.12.4 interpreter at /home/student/repo/.venv/bin/python3
      -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
      0.00ns INFO     cocotb                             Running on Icarus Verilog version 12.0 (stable)
-     0.00ns INFO     cocotb                             Seeding Python random module with 1795960144
+     0.00ns INFO     cocotb                             Seeding Python random module with 1796065032
      0.00ns INFO     cocotb                             Initialized cocotb v2.0.0 from /home/student/repo/.venv/lib/python3.12/site-packages/cocotb
      0.00ns INFO     cocotb                             Running tests
      0.00ns INFO     cocotb.regression                  running tests.cl_marb_dyn_default_prio_demo.cl_marb_dyn_default_prio_demo (1/1)
@@ -35,8 +35,8 @@ COCOTB_TEST_MODULES=tests.cl_marb_dyn_default_prio_demo COCOTB_TESTCASE= COCOTB_
      0.00ns INFO     ..c/tb/cl_marb_tb_base_test.py(66) [uvm_test_top]: Start build_phase() -> MARB base test
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(108) [uvm_test_top]: DUT parameters: ADDR_WIDTH = 8, DATA_WIDTH = 8
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(162) [uvm_test_top]: End build_phase() -> MARB base test
-     0.00ns INFO     ..arb/src/tb/cl_marb_tb_env.py(48) [uvm_test_top.marb_tb_env]: Start build_phase() -> MARB env
-     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(165) [uvm_test_top.marb_tb_env]: End build_phase() -> MARB env
+     0.00ns INFO     ..arb/src/tb/cl_marb_tb_env.py(50) [uvm_test_top.marb_tb_env]: Start build_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(172) [uvm_test_top.marb_tb_env]: End build_phase() -> MARB env
      0.00ns INFO     ..marb_tb_virtual_sequencer.py(41) [uvm_test_top.marb_tb_env.virtual_sequencer]: Start build_phase() -> MARB virtual sequencer
      0.00ns INFO     ..marb_tb_virtual_sequencer.py(51) [uvm_test_top.marb_tb_env.virtual_sequencer]: End build_phase() -> MARB virtual sequencer
      0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(46) [uvm_test_top.marb_tb_env.apb_agent]: Start build_phase() -> APB agent
@@ -118,8 +118,8 @@ COCOTB_TEST_MODULES=tests.cl_marb_dyn_default_prio_demo COCOTB_TESTCASE= COCOTB_
      0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: End connect_phase() -> SDT driver
      0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_mif_agent]: Start connect_phase() -> SDT agent
      0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_mif_agent]: End connect_phase() -> SDT agent
-     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(168) [uvm_test_top.marb_tb_env]: Start connect_phase() -> MARB env
-     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(194) [uvm_test_top.marb_tb_env]: End connect_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(175) [uvm_test_top.marb_tb_env]: Start connect_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(201) [uvm_test_top.marb_tb_env]: End connect_phase() -> MARB env
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(165) [uvm_test_top]: Start connect_phase() -> MARB base test
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(208) [uvm_test_top]: End connect_phase() -> MARB base test
      0.00ns INFO     ..tb/uvc/apb/cl_apb_monitor.py(43) [uvm_test_top.marb_tb_env.apb_agent.monitor]: Start run_phase() -> APB monitor
@@ -143,16 +143,16 @@ COCOTB_TEST_MODULES=tests.cl_marb_dyn_default_prio_demo COCOTB_TESTCASE= COCOTB_
      0.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(43) [uvm_test_top.marb_tb_env.scoreboard]: Start run_phase() -> Scoreboard
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(211) [uvm_test_top]: Start run_phase() -> MARB base test
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(215) [uvm_test_top]: clock started
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(231) [uvm_test_top]: Waiting for reset
      0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Base driver - flushing_queue task
      0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Base driver - flushing_queue task
      0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Base driver - flushing_queue task
      0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Base driver - flushing_queue task
-     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(231) [uvm_test_top]: Waiting for reset
-    38.00ns INFO     ../tb/cl_marb_tb_base_test.py(238) [uvm_test_top]: Reset Done
-    38.00ns INFO     ../tb/cl_marb_tb_base_test.py(218) [uvm_test_top]: End run_phase() -> MARB base test
-[if_sdt_assert_check_mif] PR2 violated at 68.0 ns: addr was XXXXXXXX while rd/wr was asserted
-    68.00ns WARNING  ..b/uvc/sdt/cl_sdt_monitor.py(133) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: addr has value: XXXXXXXX
-    70.00ns WARNING  ..dt_base_driver.drive_transaction Can't convert LogicArray to int: it contains non-0/1 values
+    27.00ns INFO     ../tb/cl_marb_tb_base_test.py(238) [uvm_test_top]: Reset Done
+    27.00ns INFO     ../tb/cl_marb_tb_base_test.py(218) [uvm_test_top]: End run_phase() -> MARB base test
+[if_sdt_assert_check_mif] PR2 violated at 72.0 ns: addr was XXXXXXXX while rd/wr was asserted
+    72.00ns WARNING  ..b/uvc/sdt/cl_sdt_monitor.py(133) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: addr has value: XXXXXXXX
+    75.00ns WARNING  ..dt_base_driver.drive_transaction Can't convert LogicArray to int: it contains non-0/1 values
                                                         Traceback (most recent call last):
                                                           File "/home/student/repo/assignment/marb/src/tb/uvc/sdt/cl_sdt_base_driver.py", line 101, in drive_transaction
                                                             await self.get_and_drive_process
@@ -191,13 +191,13 @@ COCOTB_TEST_MODULES=tests.cl_marb_dyn_default_prio_demo COCOTB_TESTCASE= COCOTB_
                                                           File "/home/student/repo/.venv/lib/python3.12/site-packages/cocotb/types/_logic_array.py", line 294, in _get_int
                                                             raise ValueError(
                                                         ValueError: Can't convert LogicArray to int: it contains non-0/1 values
-    70.00ns WARNING  cocotb.regression                  tests.cl_marb_dyn_default_prio_demo.cl_marb_dyn_default_prio_demo failed
-    70.00ns INFO     cocotb.regression                  ***************************************************************************************************************************
+    75.00ns WARNING  cocotb.regression                  tests.cl_marb_dyn_default_prio_demo.cl_marb_dyn_default_prio_demo failed
+    75.00ns INFO     cocotb.regression                  ***************************************************************************************************************************
                                                         ** TEST                                                               STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
                                                         ***************************************************************************************************************************
-                                                        ** tests.cl_marb_dyn_default_prio_demo.cl_marb_dyn_default_prio_demo   FAIL          70.00           0.14        494.87  **
+                                                        ** tests.cl_marb_dyn_default_prio_demo.cl_marb_dyn_default_prio_demo   FAIL          75.00           0.47        160.88  **
                                                         ***************************************************************************************************************************
-                                                        ** TESTS=1 PASS=0 FAIL=1 SKIP=0                                                      70.00           0.14        491.87  **
+                                                        ** TESTS=1 PASS=0 FAIL=1 SKIP=0                                                      75.00           0.47        159.89  **
                                                         ***************************************************************************************************************************
 FST info: dumpfile sim_build_dyn_default_prio/mem_arb_wrapper.fst opened for output.
 make[2]: *** [/home/student/repo/.venv/lib/python3.12/site-packages/cocotb_tools/makefiles/simulators/Makefile.icarus:67: /home/student/repo/assignment/marb/src/tb/sim_build_dyn_default_prio/results.xml] Error 1

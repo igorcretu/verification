@@ -1,0 +1,699 @@
+make COCOTB_TEST_MODULES=tests.cl_marb_prio_sweep_test WAVES=1
+make[1]: Entering directory '/home/student/repo/assignment/marb/src/tb'
+rm -f /home/student/repo/assignment/marb/src/tb/sim_build_mut_arb3/results.xml
+"make" -f Makefile /home/student/repo/assignment/marb/src/tb/sim_build_mut_arb3/results.xml
+make[2]: Entering directory '/home/student/repo/assignment/marb/src/tb'
+/usr/local/bin/iverilog -o sim_build_mut_arb3/sim.vvp -s mem_arb_wrapper -g2012 -Pmem_arb_wrapper.ADDR_WIDTH=8 -Pmem_arb_wrapper.DATA_WIDTH=8 -f sim_build_mut_arb3/cmds.f -I/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3 -s cocotb_iverilog_dump  /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/pkg_mem_arb_types.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/priority_sel.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/single_sort.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/mem_arb.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/mem_arb_wrapper.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/crc8.sv sim_build_mut_arb3/cocotb_iverilog_dump.v
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/crc8.sv:22: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/crc8.sv:22: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:148: warning: A for statement must use the index (i) in the condition expression to be synthesized in an always_comb process.
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:163: warning: A for statement must use the index (i) in the condition expression to be synthesized in an always_comb process.
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb3/apb_config_if.sv:68: warning: A for statement must use the index (i) in the condition expression to be synthesized in an always_ff process.
+rm -f /home/student/repo/assignment/marb/src/tb/sim_build_mut_arb3/results.xml
+COCOTB_TEST_MODULES=tests.cl_marb_prio_sweep_test COCOTB_TESTCASE= COCOTB_TEST_FILTER= COCOTB_TOPLEVEL=mem_arb_wrapper TOPLEVEL_LANG=verilog \
+         /usr/local/bin/vvp -M /home/student/repo/.venv/lib/python3.12/site-packages/cocotb/libs -m libcocotbvpi_icarus   sim_build_mut_arb3/sim.vvp  -fst 
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:93   in _embed_init_python              Using Python 3.12.4 interpreter at /home/student/repo/.venv/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 12.0 (stable)
+     0.00ns INFO     cocotb                             Seeding Python random module with 1796065089
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.0 from /home/student/repo/.venv/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running tests.cl_marb_prio_sweep_test.cl_marb_prio_sweep_test (1/1)
+                                                            Directed test sweeping the register configurations (all priority orderings, ties and value ranges)
+     0.00ns INFO     ..c/tb/cl_marb_tb_base_test.py(66) [uvm_test_top]: Start build_phase() -> MARB base test
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(108) [uvm_test_top]: DUT parameters: ADDR_WIDTH = 8, DATA_WIDTH = 8
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(162) [uvm_test_top]: End build_phase() -> MARB base test
+     0.00ns INFO     ..arb/src/tb/cl_marb_tb_env.py(50) [uvm_test_top.marb_tb_env]: Start build_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(172) [uvm_test_top.marb_tb_env]: End build_phase() -> MARB env
+     0.00ns INFO     ..marb_tb_virtual_sequencer.py(41) [uvm_test_top.marb_tb_env.virtual_sequencer]: Start build_phase() -> MARB virtual sequencer
+     0.00ns INFO     ..marb_tb_virtual_sequencer.py(51) [uvm_test_top.marb_tb_env.virtual_sequencer]: End build_phase() -> MARB virtual sequencer
+     0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(46) [uvm_test_top.marb_tb_env.apb_agent]: Start build_phase() -> APB agent
+     0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(82) [uvm_test_top.marb_tb_env.apb_agent]: End build_phase() -> APB agent
+     0.00ns INFO     ..tb/uvc/apb/cl_apb_monitor.py(31) [uvm_test_top.marb_tb_env.apb_agent.monitor]: Start build_phase() -> APB monitor
+     0.00ns INFO     ..tb/uvc/apb/cl_apb_monitor.py(40) [uvm_test_top.marb_tb_env.apb_agent.monitor]: End build_phase() -> APB monitor
+     0.00ns INFO     ..vc/apb/cl_apb_base_driver.py(33) [uvm_test_top.marb_tb_env.apb_agent.driver]: Start build_phase() -> APB driver
+     0.00ns INFO     ..vc/apb/cl_apb_base_driver.py(42) [uvm_test_top.marb_tb_env.apb_agent.driver]: End build_phase() -> APB driver
+     0.00ns INFO     ../uvc/apb/cl_apb_sequencer.py(13) [uvm_test_top.marb_tb_env.apb_agent.sequencer]: Start build_phase() -> APB sequencer
+     0.00ns INFO     ../uvc/apb/cl_apb_sequencer.py(18) [uvm_test_top.marb_tb_env.apb_agent.sequencer]: End build_phase() -> APB sequencer
+     0.00ns INFO     ..b/uvc/apb/cl_apb_coverage.py(14) [uvm_test_top.marb_tb_env.apb_agent.coverage]: Start build_phase() -> APB coverage
+     0.00ns INFO     ..b/uvc/apb/cl_apb_coverage.py(23) [uvm_test_top.marb_tb_env.apb_agent.coverage]: End build_phase() -> APB coverage
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(52) [uvm_test_top.marb_tb_env.sdt_cif0_agent]: Start build_phase() -> SDT agent
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(86) [uvm_test_top.marb_tb_env.sdt_cif0_agent]: End build_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(40) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Start build_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(58) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: End build_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(27) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Start build_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(41) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: End build_phase() -> SDT driver
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(12) [uvm_test_top.marb_tb_env.sdt_cif0_agent.sequencer]: Start build_phase() -> SDT sequencer
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(15) [uvm_test_top.marb_tb_env.sdt_cif0_agent.sequencer]: End build_phase() -> SDT sequencer
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(17) [uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage]: Start build_phase() -> SDT coverage
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(30) [uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage]: End build_phase() -> SDT coverage
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(52) [uvm_test_top.marb_tb_env.sdt_cif1_agent]: Start build_phase() -> SDT agent
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(86) [uvm_test_top.marb_tb_env.sdt_cif1_agent]: End build_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(40) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Start build_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(58) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: End build_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(27) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Start build_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(41) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: End build_phase() -> SDT driver
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(12) [uvm_test_top.marb_tb_env.sdt_cif1_agent.sequencer]: Start build_phase() -> SDT sequencer
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(15) [uvm_test_top.marb_tb_env.sdt_cif1_agent.sequencer]: End build_phase() -> SDT sequencer
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(17) [uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage]: Start build_phase() -> SDT coverage
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(30) [uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage]: End build_phase() -> SDT coverage
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(52) [uvm_test_top.marb_tb_env.sdt_cif2_agent]: Start build_phase() -> SDT agent
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(86) [uvm_test_top.marb_tb_env.sdt_cif2_agent]: End build_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(40) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Start build_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(58) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: End build_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(27) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Start build_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(41) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: End build_phase() -> SDT driver
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(12) [uvm_test_top.marb_tb_env.sdt_cif2_agent.sequencer]: Start build_phase() -> SDT sequencer
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(15) [uvm_test_top.marb_tb_env.sdt_cif2_agent.sequencer]: End build_phase() -> SDT sequencer
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(17) [uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage]: Start build_phase() -> SDT coverage
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(30) [uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage]: End build_phase() -> SDT coverage
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(52) [uvm_test_top.marb_tb_env.sdt_mif_agent]: Start build_phase() -> SDT agent
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(86) [uvm_test_top.marb_tb_env.sdt_mif_agent]: End build_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(40) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Start build_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(58) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: End build_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(27) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Start build_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(41) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: End build_phase() -> SDT driver
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(12) [uvm_test_top.marb_tb_env.sdt_mif_agent.sequencer]: Start build_phase() -> SDT sequencer
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(15) [uvm_test_top.marb_tb_env.sdt_mif_agent.sequencer]: End build_phase() -> SDT sequencer
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(17) [uvm_test_top.marb_tb_env.sdt_mif_agent.coverage]: Start build_phase() -> SDT coverage
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(30) [uvm_test_top.marb_tb_env.sdt_mif_agent.coverage]: End build_phase() -> SDT coverage
+     0.00ns INFO     ..tb/uvc/ssdt/cl_ssdt_agent.py(49) [uvm_test_top.marb_tb_env.ssdt_crc_agent]: Building Agent ssdt_crc_agent...
+     0.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(22) [uvm_test_top.marb_tb_env.scoreboard]: Start build_phase() -> Scoreboard
+     0.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(40) [uvm_test_top.marb_tb_env.scoreboard]: End build_phase() -> Scoreboard
+     0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(85) [uvm_test_top.marb_tb_env.apb_agent]: Start connect_phase() -> APB agent
+     0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(99) [uvm_test_top.marb_tb_env.apb_agent]: End connect_phase() -> APB agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(61) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Start connect_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(64) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: End connect_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(44) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Start connect_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: End connect_phase() -> SDT driver
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_cif0_agent]: Start connect_phase() -> SDT agent
+     0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_cif0_agent]: End connect_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(61) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Start connect_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(64) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: End connect_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(44) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Start connect_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: End connect_phase() -> SDT driver
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_cif1_agent]: Start connect_phase() -> SDT agent
+     0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_cif1_agent]: End connect_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(61) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Start connect_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(64) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: End connect_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(44) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Start connect_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: End connect_phase() -> SDT driver
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_cif2_agent]: Start connect_phase() -> SDT agent
+     0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_cif2_agent]: End connect_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(61) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Start connect_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(64) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: End connect_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(44) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Start connect_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: End connect_phase() -> SDT driver
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_mif_agent]: Start connect_phase() -> SDT agent
+     0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_mif_agent]: End connect_phase() -> SDT agent
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(175) [uvm_test_top.marb_tb_env]: Start connect_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(201) [uvm_test_top.marb_tb_env]: End connect_phase() -> MARB env
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(165) [uvm_test_top]: Start connect_phase() -> MARB base test
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(208) [uvm_test_top]: End connect_phase() -> MARB base test
+     0.00ns INFO     ..tb/uvc/apb/cl_apb_monitor.py(43) [uvm_test_top.marb_tb_env.apb_agent.monitor]: Start run_phase() -> APB monitor
+     0.00ns INFO     ..vc/apb/cl_apb_base_driver.py(50) [uvm_test_top.marb_tb_env.apb_agent.driver]: Start run_phase() -> APB driver
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(67) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Start run_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(75) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: End run_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(55) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Start run_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(63) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: End run_phase() -> SDT driver
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(67) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Start run_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(75) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: End run_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(55) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Start run_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(63) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: End run_phase() -> SDT driver
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(67) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Start run_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(75) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: End run_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(55) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Start run_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(63) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: End run_phase() -> SDT driver
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(67) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Start run_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(75) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: End run_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(55) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Start run_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(63) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: End run_phase() -> SDT driver
+     0.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(43) [uvm_test_top.marb_tb_env.scoreboard]: Start run_phase() -> Scoreboard
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(211) [uvm_test_top]: Start run_phase() -> MARB base test
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(215) [uvm_test_top]: clock started
+     0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Base driver - flushing_queue task
+     0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Base driver - flushing_queue task
+     0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Base driver - flushing_queue task
+     0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Base driver - flushing_queue task
+    15.00ns INFO     ../tb/cl_marb_tb_base_test.py(231) [uvm_test_top]: Waiting for reset
+   105.00ns INFO     ../tb/cl_marb_tb_base_test.py(238) [uvm_test_top]: Reset Done
+   105.00ns INFO     ../tb/cl_marb_tb_base_test.py(218) [uvm_test_top]: End run_phase() -> MARB base test
+[cl_marb_timing_checker] ARB3 violated at 330.0 ns: CIF0 acknowledged without MIF acknowledge
+   335.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #68: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 17, data = 1
+[if_sdt_assert_check_cif0] PR4 violated at 335.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 335.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 335.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 335.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 335.0 ns: rd of CIF0 is 0, MIF rd is 1
+   340.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #69: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 17, data = 1
+   340.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 17, data = 1, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 17, data = 1, crc = 69
+[cl_marb_timing_checker] ARB3 violated at 345.0 ns: CIF1 acknowledged without MIF acknowledge
+   350.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #71: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 34, data = 2
+[if_sdt_assert_check_cif1] PR4 violated at 350.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 350.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 350.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 350.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 350.0 ns: rd of CIF1 is 0, MIF rd is 1
+   355.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #72: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 34, data = 2
+   355.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 34, data = 2, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 34, data = 2, crc = 138
+[cl_marb_timing_checker] ARB3 violated at 360.0 ns: CIF2 acknowledged without MIF acknowledge
+   365.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #74: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 51, data = 3
+[if_sdt_assert_check_cif2] PR4 violated at 365.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 365.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 365.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 365.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 365.0 ns: rd of CIF2 is 0, MIF rd is 1
+   370.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #75: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 51, data = 3
+   370.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 51, data = 3, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 51, data = 3, crc = 207
+[cl_marb_timing_checker] ARB3 violated at 490.0 ns: CIF0 acknowledged without MIF acknowledge
+   495.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #100: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 495.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 495.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 495.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 495.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 495.0 ns: rd of CIF0 is 0, MIF rd is 1
+   500.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #101: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+   500.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 505.0 ns: CIF1 acknowledged without MIF acknowledge
+   510.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #103: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 510.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 510.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 510.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 510.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 510.0 ns: rd of CIF1 is 0, MIF rd is 1
+   515.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #104: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+   515.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 520.0 ns: CIF2 acknowledged without MIF acknowledge
+   525.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #106: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 525.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 525.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 525.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 525.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 525.0 ns: rd of CIF2 is 0, MIF rd is 1
+   530.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #107: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+   530.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 635.0 ns: CIF0 acknowledged without MIF acknowledge
+   640.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #129: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 640.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 640.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 640.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 640.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 640.0 ns: rd of CIF0 is 0, MIF rd is 1
+   645.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #130: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+   645.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 650.0 ns: CIF2 acknowledged without MIF acknowledge
+   655.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #132: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 655.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 655.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 655.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 655.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 655.0 ns: rd of CIF2 is 0, MIF rd is 1
+   660.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #133: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+   660.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 665.0 ns: CIF1 acknowledged without MIF acknowledge
+   670.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #135: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 670.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 670.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 670.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 670.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 670.0 ns: rd of CIF1 is 0, MIF rd is 1
+   675.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #136: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+   675.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 780.0 ns: CIF1 acknowledged without MIF acknowledge
+   785.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #158: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 785.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 785.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 785.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 785.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 785.0 ns: rd of CIF1 is 0, MIF rd is 1
+   790.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #159: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+   790.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 795.0 ns: CIF0 acknowledged without MIF acknowledge
+   800.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #161: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 800.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 800.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 800.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 800.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 800.0 ns: rd of CIF0 is 0, MIF rd is 1
+   805.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #162: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+   805.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 810.0 ns: CIF2 acknowledged without MIF acknowledge
+   815.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #164: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 815.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 815.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 815.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 815.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 815.0 ns: rd of CIF2 is 0, MIF rd is 1
+   820.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #165: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+   820.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 925.0 ns: CIF1 acknowledged without MIF acknowledge
+   930.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #187: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 930.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 930.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 930.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 930.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 930.0 ns: rd of CIF1 is 0, MIF rd is 1
+   935.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #188: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+   935.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 940.0 ns: CIF2 acknowledged without MIF acknowledge
+   945.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #190: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 945.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 945.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 945.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 945.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 945.0 ns: rd of CIF2 is 0, MIF rd is 1
+   950.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #191: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+   950.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 955.0 ns: CIF0 acknowledged without MIF acknowledge
+   960.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #193: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 960.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 960.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 960.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 960.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 960.0 ns: rd of CIF0 is 0, MIF rd is 1
+   965.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #194: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+   965.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 1070.0 ns: CIF2 acknowledged without MIF acknowledge
+  1075.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #216: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 1075.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1075.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1075.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1075.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1075.0 ns: rd of CIF2 is 0, MIF rd is 1
+  1080.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #217: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1080.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 1085.0 ns: CIF0 acknowledged without MIF acknowledge
+  1090.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #219: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 1090.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1090.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1090.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1090.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1090.0 ns: rd of CIF0 is 0, MIF rd is 1
+  1095.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #220: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1095.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 1100.0 ns: CIF1 acknowledged without MIF acknowledge
+  1105.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #222: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 1105.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1105.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1105.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1105.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1105.0 ns: rd of CIF1 is 0, MIF rd is 1
+  1110.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #223: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1110.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 1215.0 ns: CIF2 acknowledged without MIF acknowledge
+  1220.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #245: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 1220.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1220.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1220.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1220.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1220.0 ns: rd of CIF2 is 0, MIF rd is 1
+  1225.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #246: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1225.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 1230.0 ns: CIF1 acknowledged without MIF acknowledge
+  1235.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #248: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 1235.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1235.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1235.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1235.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1235.0 ns: rd of CIF1 is 0, MIF rd is 1
+  1240.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #249: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1240.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 1245.0 ns: CIF0 acknowledged without MIF acknowledge
+  1250.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #251: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 1250.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1250.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1250.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1250.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1250.0 ns: rd of CIF0 is 0, MIF rd is 1
+  1255.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #252: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1255.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 1360.0 ns: CIF0 acknowledged without MIF acknowledge
+  1365.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #274: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 1365.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1365.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1365.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1365.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1365.0 ns: rd of CIF0 is 0, MIF rd is 1
+  1370.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #275: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1370.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 1375.0 ns: CIF1 acknowledged without MIF acknowledge
+  1380.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #277: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 1380.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1380.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1380.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1380.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1380.0 ns: rd of CIF1 is 0, MIF rd is 1
+  1385.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #278: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1385.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 1390.0 ns: CIF2 acknowledged without MIF acknowledge
+  1395.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #280: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 1395.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1395.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1395.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1395.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1395.0 ns: rd of CIF2 is 0, MIF rd is 1
+  1400.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #281: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1400.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 1505.0 ns: CIF0 acknowledged without MIF acknowledge
+  1510.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #303: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 1510.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1510.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1510.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1510.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1510.0 ns: rd of CIF0 is 0, MIF rd is 1
+  1515.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #304: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1515.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 1520.0 ns: CIF1 acknowledged without MIF acknowledge
+  1525.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #306: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 1525.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1525.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1525.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1525.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1525.0 ns: rd of CIF1 is 0, MIF rd is 1
+  1530.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #307: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1530.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 1535.0 ns: CIF2 acknowledged without MIF acknowledge
+  1540.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #309: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 1540.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1540.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1540.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1540.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1540.0 ns: rd of CIF2 is 0, MIF rd is 1
+  1545.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #310: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1545.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 1650.0 ns: CIF1 acknowledged without MIF acknowledge
+  1655.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #332: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 1655.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1655.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1655.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1655.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1655.0 ns: rd of CIF1 is 0, MIF rd is 1
+  1660.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #333: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1660.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 1665.0 ns: CIF2 acknowledged without MIF acknowledge
+  1670.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #335: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 1670.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1670.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1670.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1670.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1670.0 ns: rd of CIF2 is 0, MIF rd is 1
+  1675.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #336: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1675.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 1680.0 ns: CIF0 acknowledged without MIF acknowledge
+  1685.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #338: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 1685.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1685.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1685.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1685.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1685.0 ns: rd of CIF0 is 0, MIF rd is 1
+  1690.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #339: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1690.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 1795.0 ns: CIF0 acknowledged without MIF acknowledge
+  1800.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #361: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 1800.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1800.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1800.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1800.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1800.0 ns: rd of CIF0 is 0, MIF rd is 1
+  1805.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #362: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1805.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 1810.0 ns: CIF2 acknowledged without MIF acknowledge
+  1815.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #364: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 1815.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1815.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1815.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1815.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1815.0 ns: rd of CIF2 is 0, MIF rd is 1
+  1820.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #365: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1820.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 1825.0 ns: CIF1 acknowledged without MIF acknowledge
+  1830.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #367: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 1830.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1830.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1830.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1830.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1830.0 ns: rd of CIF1 is 0, MIF rd is 1
+  1835.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #368: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1835.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 1940.0 ns: CIF0 acknowledged without MIF acknowledge
+  1945.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #390: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 1945.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1945.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1945.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1945.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1945.0 ns: rd of CIF0 is 0, MIF rd is 1
+  1950.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #391: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1950.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 1955.0 ns: CIF1 acknowledged without MIF acknowledge
+  1960.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #393: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 1960.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1960.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1960.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1960.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1960.0 ns: rd of CIF1 is 0, MIF rd is 1
+  1965.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #394: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1965.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 1970.0 ns: CIF2 acknowledged without MIF acknowledge
+  1975.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #396: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 1975.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 1975.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 1975.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 1975.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 1975.0 ns: rd of CIF2 is 0, MIF rd is 1
+  1980.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #397: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1980.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 2085.0 ns: CIF0 acknowledged without MIF acknowledge
+  2090.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #419: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 2090.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2090.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2090.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2090.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2090.0 ns: rd of CIF0 is 0, MIF rd is 1
+  2095.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #420: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  2095.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 2100.0 ns: CIF1 acknowledged without MIF acknowledge
+  2105.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #422: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 2105.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2105.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2105.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2105.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2105.0 ns: rd of CIF1 is 0, MIF rd is 1
+  2110.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #423: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  2110.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 2115.0 ns: CIF2 acknowledged without MIF acknowledge
+  2120.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #425: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 2120.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2120.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2120.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2120.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2120.0 ns: rd of CIF2 is 0, MIF rd is 1
+  2125.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #426: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  2125.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 2230.0 ns: CIF2 acknowledged without MIF acknowledge
+  2235.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #448: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 2235.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2235.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2235.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2235.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2235.0 ns: rd of CIF2 is 0, MIF rd is 1
+  2240.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #449: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  2240.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 2245.0 ns: CIF1 acknowledged without MIF acknowledge
+  2250.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #451: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 2250.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2250.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2250.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2250.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2250.0 ns: rd of CIF1 is 0, MIF rd is 1
+  2255.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #452: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  2255.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 2260.0 ns: CIF0 acknowledged without MIF acknowledge
+  2265.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #454: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 2265.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2265.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2265.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2265.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2265.0 ns: rd of CIF0 is 0, MIF rd is 1
+  2270.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #455: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  2270.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 2375.0 ns: CIF2 acknowledged without MIF acknowledge
+  2380.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #477: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 2380.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2380.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2380.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2380.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2380.0 ns: rd of CIF2 is 0, MIF rd is 1
+  2385.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #478: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  2385.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 2390.0 ns: CIF1 acknowledged without MIF acknowledge
+  2395.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #480: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 2395.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2395.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2395.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2395.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2395.0 ns: rd of CIF1 is 0, MIF rd is 1
+  2400.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #481: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  2400.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 2405.0 ns: CIF0 acknowledged without MIF acknowledge
+  2410.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #483: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 2410.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2410.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2410.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2410.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2410.0 ns: rd of CIF0 is 0, MIF rd is 1
+  2415.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #484: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  2415.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 2520.0 ns: CIF2 acknowledged without MIF acknowledge
+  2525.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #506: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 2525.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2525.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2525.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2525.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2525.0 ns: rd of CIF2 is 0, MIF rd is 1
+  2530.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #507: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  2530.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 2535.0 ns: CIF1 acknowledged without MIF acknowledge
+  2540.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #509: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 2540.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2540.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2540.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2540.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2540.0 ns: rd of CIF1 is 0, MIF rd is 1
+  2545.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #510: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  2545.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 2550.0 ns: CIF0 acknowledged without MIF acknowledge
+  2555.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #512: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 2555.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2555.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2555.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2555.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2555.0 ns: rd of CIF0 is 0, MIF rd is 1
+  2560.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #513: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  2560.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 2665.0 ns: CIF1 acknowledged without MIF acknowledge
+  2670.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #535: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 2670.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2670.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2670.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2670.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2670.0 ns: rd of CIF1 is 0, MIF rd is 1
+  2675.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #536: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  2675.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 2680.0 ns: CIF0 acknowledged without MIF acknowledge
+  2685.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #538: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 2685.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2685.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2685.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2685.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2685.0 ns: rd of CIF0 is 0, MIF rd is 1
+  2690.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #539: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  2690.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 2695.0 ns: CIF2 acknowledged without MIF acknowledge
+  2700.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #541: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 2700.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2700.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2700.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2700.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2700.0 ns: rd of CIF2 is 0, MIF rd is 1
+  2705.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #542: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  2705.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 2810.0 ns: CIF0 acknowledged without MIF acknowledge
+  2815.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #564: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+[if_sdt_assert_check_cif0] PR4 violated at 2815.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2815.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2815.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2815.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2815.0 ns: rd of CIF0 is 0, MIF rd is 1
+  2820.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #565: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  2820.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 170, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB3 violated at 2825.0 ns: CIF1 acknowledged without MIF acknowledge
+  2830.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #567: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+[if_sdt_assert_check_cif1] PR4 violated at 2830.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2830.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2830.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2830.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2830.0 ns: rd of CIF1 is 0, MIF rd is 1
+  2835.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #568: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  2835.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 187, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB3 violated at 2840.0 ns: CIF2 acknowledged without MIF acknowledge
+  2845.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #570: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+[if_sdt_assert_check_cif2] PR4 violated at 2845.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2845.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2845.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2845.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2845.0 ns: rd of CIF2 is 0, MIF rd is 1
+  2850.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #571: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  2850.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 204, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB3 violated at 2925.0 ns: CIF0 acknowledged without MIF acknowledge
+  2930.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #587: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 81, data = 10
+[if_sdt_assert_check_cif0] PR4 violated at 2930.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2930.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2930.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2930.0 ns: CIF0 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2930.0 ns: rd of CIF0 is 0, MIF rd is 1
+  2935.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #588: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 81, data = 10
+  2935.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 81, data = 10, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 81, data = 10, crc = 47
+[cl_marb_timing_checker] ARB3 violated at 2940.0 ns: CIF1 acknowledged without MIF acknowledge
+  2945.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #590: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 82, data = 11
+[if_sdt_assert_check_cif1] PR4 violated at 2945.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2945.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2945.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2945.0 ns: CIF1 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2945.0 ns: rd of CIF1 is 0, MIF rd is 1
+  2950.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #591: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 82, data = 11
+  2950.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 82, data = 11, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 82, data = 11, crc = 23
+[cl_marb_timing_checker] ARB3 violated at 2955.0 ns: CIF2 acknowledged without MIF acknowledge
+  2960.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #593: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 83, data = 12
+[if_sdt_assert_check_cif2] PR4 violated at 2960.0 ns: ack asserted without rd or wr
+[if_sdt_assert_check_mif] PR2 violated at 2960.0 ns: addr was XXXXXXXX while rd/wr was asserted
+[if_sdt_assert_check_mif] PR5 violated at 2960.0 ns: rd_data was XXXXXXXX while ack was asserted in a read
+[cl_marb_timing_checker] ARB3 violated at 2960.0 ns: CIF2 acknowledged without a request
+[cl_marb_timing_checker] ARB4 violated at 2960.0 ns: rd of CIF2 is 0, MIF rd is 1
+  2965.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #594: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 83, data = 12
+  2965.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 83, data = 12, crc = 0, expected ref_model_item : access = AccessType.WR, addr = 83, data = 12, crc = 23
+  2985.00ns WARNING  ..eep_test.cl_marb_prio_sweep_test if_sdt_assert_check_cif0 failed: {'PR1': 0, 'PR2': 0, 'PR3': 0, 'PR4': 19, 'PR5': 0}
+                                                        assert False
+                                                         +  where False = <uvc.sdt.sdt_if_assertions.if_sdt_assert_check object at 0x7580c917cfe0>.passed
+                                                        Traceback (most recent call last):
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py", line 42, in test_obj
+                                                            await uvm_root().run_test(
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/s13_uvm_component.py", line 480, in run_test
+                                                            self.running_phase.traverse(self.uvm_test_top)
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/s09_phasing.py", line 65, in traverse
+                                                            cls.traverse(child)
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/s09_phasing.py", line 63, in traverse
+                                                            cls.execute(comp)  # first we execute this node then its children
+                                                            ^^^^^^^^^^^^^^^^^
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/s09_phasing.py", line 44, in execute
+                                                            method()
+                                                          File "/home/student/repo/assignment/marb/src/tb/cl_marb_tb_env.py", line 233, in check_phase
+                                                            assert assert_check.passed, f"{assert_check.name} failed: {assert_check.failures}"
+                                                        AssertionError: if_sdt_assert_check_cif0 failed: {'PR1': 0, 'PR2': 0, 'PR3': 0, 'PR4': 19, 'PR5': 0}
+                                                        assert False
+                                                         +  where False = <uvc.sdt.sdt_if_assertions.if_sdt_assert_check object at 0x7580c917cfe0>.passed
+  2985.00ns WARNING  cocotb.regression                  tests.cl_marb_prio_sweep_test.cl_marb_prio_sweep_test failed
+  2985.00ns INFO     cocotb.regression                  ***************************************************************************************************************
+                                                        ** TEST                                                   STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************************
+                                                        ** tests.cl_marb_prio_sweep_test.cl_marb_prio_sweep_test   FAIL        2985.00           8.03        371.69  **
+                                                        ***************************************************************************************************************
+                                                        ** TESTS=1 PASS=0 FAIL=1 SKIP=0                                        2985.00           8.03        371.53  **
+                                                        ***************************************************************************************************************
+FST info: dumpfile sim_build_mut_arb3/mem_arb_wrapper.fst opened for output.
+make[2]: *** [/home/student/repo/.venv/lib/python3.12/site-packages/cocotb_tools/makefiles/simulators/Makefile.icarus:67: /home/student/repo/assignment/marb/src/tb/sim_build_mut_arb3/results.xml] Error 1
+make[2]: Leaving directory '/home/student/repo/assignment/marb/src/tb'
+make[1]: *** [/home/student/repo/.venv/lib/python3.12/site-packages/cocotb_tools/makefiles/Makefile.inc:17: sim] Error 2
+make[1]: Leaving directory '/home/student/repo/assignment/marb/src/tb'
+make: *** [Makefile:99: cl_marb_prio_sweep_test] Error 2

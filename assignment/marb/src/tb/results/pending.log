@@ -27,7 +27,7 @@ COCOTB_TEST_MODULES=tests.cl_marb_pending_test COCOTB_TESTCASE= COCOTB_TEST_FILT
      -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:93   in _embed_init_python              Using Python 3.12.4 interpreter at /home/student/repo/.venv/bin/python3
      -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
      0.00ns INFO     cocotb                             Running on Icarus Verilog version 12.0 (stable)
-     0.00ns INFO     cocotb                             Seeding Python random module with 1795960015
+     0.00ns INFO     cocotb                             Seeding Python random module with 1796064669
      0.00ns INFO     cocotb                             Initialized cocotb v2.0.0 from /home/student/repo/.venv/lib/python3.12/site-packages/cocotb
      0.00ns INFO     cocotb                             Running tests
      0.00ns INFO     cocotb.regression                  running tests.cl_marb_pending_test.cl_marb_pending_test (1/1)
@@ -35,8 +35,8 @@ COCOTB_TEST_MODULES=tests.cl_marb_pending_test COCOTB_TESTCASE= COCOTB_TEST_FILT
      0.00ns INFO     ..c/tb/cl_marb_tb_base_test.py(66) [uvm_test_top]: Start build_phase() -> MARB base test
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(108) [uvm_test_top]: DUT parameters: ADDR_WIDTH = 8, DATA_WIDTH = 8
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(162) [uvm_test_top]: End build_phase() -> MARB base test
-     0.00ns INFO     ..arb/src/tb/cl_marb_tb_env.py(48) [uvm_test_top.marb_tb_env]: Start build_phase() -> MARB env
-     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(165) [uvm_test_top.marb_tb_env]: End build_phase() -> MARB env
+     0.00ns INFO     ..arb/src/tb/cl_marb_tb_env.py(50) [uvm_test_top.marb_tb_env]: Start build_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(172) [uvm_test_top.marb_tb_env]: End build_phase() -> MARB env
      0.00ns INFO     ..marb_tb_virtual_sequencer.py(41) [uvm_test_top.marb_tb_env.virtual_sequencer]: Start build_phase() -> MARB virtual sequencer
      0.00ns INFO     ..marb_tb_virtual_sequencer.py(51) [uvm_test_top.marb_tb_env.virtual_sequencer]: End build_phase() -> MARB virtual sequencer
      0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(46) [uvm_test_top.marb_tb_env.apb_agent]: Start build_phase() -> APB agent
@@ -118,8 +118,8 @@ COCOTB_TEST_MODULES=tests.cl_marb_pending_test COCOTB_TESTCASE= COCOTB_TEST_FILT
      0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: End connect_phase() -> SDT driver
      0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_mif_agent]: Start connect_phase() -> SDT agent
      0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_mif_agent]: End connect_phase() -> SDT agent
-     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(168) [uvm_test_top.marb_tb_env]: Start connect_phase() -> MARB env
-     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(194) [uvm_test_top.marb_tb_env]: End connect_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(175) [uvm_test_top.marb_tb_env]: Start connect_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(201) [uvm_test_top.marb_tb_env]: End connect_phase() -> MARB env
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(165) [uvm_test_top]: Start connect_phase() -> MARB base test
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(208) [uvm_test_top]: End connect_phase() -> MARB base test
      0.00ns INFO     ..tb/uvc/apb/cl_apb_monitor.py(43) [uvm_test_top.marb_tb_env.apb_agent.monitor]: Start run_phase() -> APB monitor
@@ -143,28 +143,28 @@ COCOTB_TEST_MODULES=tests.cl_marb_pending_test COCOTB_TESTCASE= COCOTB_TEST_FILT
      0.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(43) [uvm_test_top.marb_tb_env.scoreboard]: Start run_phase() -> Scoreboard
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(211) [uvm_test_top]: Start run_phase() -> MARB base test
      0.00ns INFO     ../tb/cl_marb_tb_base_test.py(215) [uvm_test_top]: clock started
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(231) [uvm_test_top]: Waiting for reset
      0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Base driver - flushing_queue task
      0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Base driver - flushing_queue task
      0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Base driver - flushing_queue task
      0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Base driver - flushing_queue task
-     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(231) [uvm_test_top]: Waiting for reset
-    33.00ns INFO     ../tb/cl_marb_tb_base_test.py(238) [uvm_test_top]: Reset Done
-    33.00ns INFO     ../tb/cl_marb_tb_base_test.py(218) [uvm_test_top]: End run_phase() -> MARB base test
-   120.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #41: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 96, data = 224
-   120.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #41: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 96, data = 224
-   129.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #44: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 97, data = 225
-   129.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #44: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 97, data = 225
-   138.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #47: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 98, data = 226
-   138.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #47: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 98, data = 226
-   285.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #96: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 98, data = 226
-   285.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #96: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 98, data = 226
-   294.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #99: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 96, data = 224
-   294.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #99: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 96, data = 224
-   303.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #102: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 97, data = 225
-   303.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #102: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 97, data = 225
-   336.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(229) [uvm_test_top.marb_tb_env]: Timing checker: 4 arbitrations checked, 2 not checked
-   336.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(66) [uvm_test_top.marb_tb_env.scoreboard]: Scoreboard found 6 successes and 0 failures
-   336.00ns INFO     ../tb/cl_marb_tb_base_test.py(244) [uvm_test_top]: Start report_phase() -> MARB base test
+     7.00ns INFO     ../tb/cl_marb_tb_base_test.py(238) [uvm_test_top]: Reset Done
+     7.00ns INFO     ../tb/cl_marb_tb_base_test.py(218) [uvm_test_top]: End run_phase() -> MARB base test
+    36.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #37: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 96, data = 224
+    36.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #37: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 96, data = 224
+    39.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #40: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 97, data = 225
+    39.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #40: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 97, data = 225
+    42.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #43: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 98, data = 226
+    42.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #43: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 98, data = 226
+    91.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #92: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 98, data = 226
+    91.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #92: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 98, data = 226
+    94.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #95: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 96, data = 224
+    94.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #95: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 96, data = 224
+    97.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #98: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 97, data = 225
+    97.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #98: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 97, data = 225
+   108.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(238) [uvm_test_top.marb_tb_env]: Timing checker: 4 arbitrations checked, 2 not checked
+   108.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(66) [uvm_test_top.marb_tb_env.scoreboard]: Scoreboard found 6 successes and 0 failures
+   108.00ns INFO     ../tb/cl_marb_tb_base_test.py(244) [uvm_test_top]: Start report_phase() -> MARB base test
 cg.typename=covergroup_marb_param
 cg.typename=covergroup_trans_kind
 cg.typename=covergroup_trans_data
@@ -179,14 +179,14 @@ cg.typename=covergroup_fulltrans
 cg.typename=covergroup_delays
 cg.typename=covergroup_ssdt
 cg.typename=covergroup_marb_reg
-   336.00ns INFO     ../tb/cl_marb_tb_base_test.py(263) [uvm_test_top]: End report_phase() -> MARB base test
-   336.00ns INFO     cocotb.regression                  tests.cl_marb_pending_test.cl_marb_pending_test passed
-   336.00ns INFO     cocotb.regression                  *********************************************************************************************************
+   108.00ns INFO     ../tb/cl_marb_tb_base_test.py(263) [uvm_test_top]: End report_phase() -> MARB base test
+   108.00ns INFO     cocotb.regression                  tests.cl_marb_pending_test.cl_marb_pending_test passed
+   108.00ns INFO     cocotb.regression                  *********************************************************************************************************
                                                         ** TEST                                             STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
                                                         *********************************************************************************************************
-                                                        ** tests.cl_marb_pending_test.cl_marb_pending_test   PASS         336.00           0.35        954.27  **
+                                                        ** tests.cl_marb_pending_test.cl_marb_pending_test   PASS         108.00           0.55        197.76  **
                                                         *********************************************************************************************************
-                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                                   336.00           0.35        952.36  **
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0                                   108.00           0.55        197.28  **
                                                         *********************************************************************************************************
 FST info: dumpfile sim_build_pending/mem_arb_wrapper.fst opened for output.
 make[2]: Leaving directory '/home/student/repo/assignment/marb/src/tb'

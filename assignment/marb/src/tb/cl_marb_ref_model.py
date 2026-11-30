@@ -5,6 +5,8 @@ of a transaction which is the calculation of the CRC8 checksum. The arbitration 
 a temporal effect and is checked by the timing checker.
 """
 
+import os
+
 from pyuvm import uvm_analysis_port, uvm_subscriber
 
 from cl_marb_seq_item import cl_marb_seq_item
@@ -60,6 +62,11 @@ class cl_marb_ref_model(uvm_subscriber):
             addr_width = self.addr_width,
             data_width = self.data_width,
         )
+
+        # Inverse testing of the scoreboard (course guideline): a wrong reference model has to be caught by the
+        # scoreboard. Only used by the test run MARB_INJECT_REF_FAULT=1, see run_all.sh
+        if os.getenv("MARB_INJECT_REF_FAULT") == "1":
+            expected.crc = expected.crc ^ 0x01
 
         self.logger.debug(f"Ref. model sends {expected}")
         self.ap.write(expected)

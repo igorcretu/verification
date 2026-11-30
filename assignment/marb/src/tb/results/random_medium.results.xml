@@ -1,6 +1,6 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1795960056" />
-    <testcase name="cl_marb_random_test" classname="tests.cl_marb_random_test" file="/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py" lineno="11" time="3.0337977409362793" sim_time_ns="1622.0" ratio_time="534.6434200651177" />
+    <property name="random_seed" value="1796064750" />
+    <testcase name="cl_marb_random_test" classname="tests.cl_marb_random_test" file="/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py" lineno="11" time="10.871792554855347" sim_time_ns="1253.0" ratio_time="115.25238305254544" />
   </testsuite>
 </testsuites>

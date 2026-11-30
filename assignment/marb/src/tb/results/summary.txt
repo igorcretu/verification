@@ -1,21 +1,31 @@
-minimal                            PASS     expected pass  -> ok
-prio_sweep                         PASS     expected pass  -> ok
-pending                            PASS     expected pass  -> ok
-sdt_checker                        PASS     expected pass  -> ok
-random                             PASS     expected pass  -> ok
-random_long                        PASS     expected pass  -> ok
-random_small                       PASS     expected pass  -> ok
-random_medium                      PASS     expected pass  -> ok
-random_large                       PASS     expected pass  -> ok
-params_4_4                         PASS     expected pass  -> ok
-params_4_8                         PASS     expected pass  -> ok
-params_4_16                        PASS     expected pass  -> ok
-params_8_4                         PASS     expected pass  -> ok
-params_8_8                         PASS     expected pass  -> ok
-params_8_16                        PASS     expected pass  -> ok
-params_12_4                        PASS     expected pass  -> ok
-params_12_8                        PASS     expected pass  -> ok
-params_12_16                       PASS     expected pass  -> ok
-dyn_default_prio                   FAIL     expected fail  -> ok (expected failure)
-zero_prio_demo                     FAIL     expected fail  -> ok (expected failure)
-merged coverage: results/merged_cov.xml (view: pyucis-viewer results/merged_cov.xml)
+minimal                            PASS     expected pass  -> ok                     seed 1796064653
+prio_sweep                         PASS     expected pass  -> ok                     seed 1796064661
+pending                            PASS     expected pass  -> ok                     seed 1796064669
+sdt_checker                        PASS     expected pass  -> ok                     seed 1796064673
+neg_test                           PASS     expected pass  -> ok                     seed 1796064678
+random                             PASS     expected pass  -> ok                     seed 1796064683
+random_long                        PASS     expected pass  -> ok                     seed 1796064691
+random_small                       PASS     expected pass  -> ok                     seed 1796064741
+random_medium                      PASS     expected pass  -> ok                     seed 1796064750
+random_large                       PASS     expected pass  -> ok                     seed 1796064767
+params_4_4                         PASS     expected pass  -> ok                     seed 1796064904
+params_4_8                         PASS     expected pass  -> ok                     seed 1796064918
+params_4_16                        PASS     expected pass  -> ok                     seed 1796064934
+params_8_4                         PASS     expected pass  -> ok                     seed 1796064948
+params_8_8                         PASS     expected pass  -> ok                     seed 1796064965
+params_8_16                        PASS     expected pass  -> ok                     seed 1796064980
+params_12_4                        PASS     expected pass  -> ok                     seed 1796064995
+params_12_8                        PASS     expected pass  -> ok                     seed 1796065006
+params_12_16                       PASS     expected pass  -> ok                     seed 1796065019
+dyn_default_prio                   FAIL     expected fail  -> ok (expected failure)  seed 1796065032
+zero_prio_demo                     FAIL     expected fail  -> ok (expected failure)  seed 1796065040
+mut_arb1                           DETECTED expected ARB1 violated     -> ok
+mut_arb2                           DETECTED expected ARB2 violated     -> ok
+mut_arb3                           DETECTED expected ARB3 violated     -> ok
+mut_arb4                           DETECTED expected ARB4 violated     -> ok
+mut_arb5                           DETECTED expected ARB5 violated     -> ok
+mut_arb6                           DETECTED expected ARB6 violated     -> ok
+mut_arb7                           DETECTED expected ARB7 violated     -> ok
+mut_crc                            DETECTED expected Mismatch: DUT     -> ok
+ref_fault                          DETECTED expected Mismatch: DUT     -> ok
+merged coverage: results/merged_cov.xml, results/merged_report.txt (view: pyucis-viewer results/merged_cov.xml)

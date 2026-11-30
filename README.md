@@ -34,8 +34,11 @@ Clone inside the container: a Windows checkout has CRLF line endings, which brea
 
 ## Results
 
-`bash run_all.sh` runs 20 simulations in the course environment (Icarus Verilog 12.0, Python 3.12, cocotb 2.0.0, pyuvm 4.0.1,
-pyvsc 0.8.8): 18 functional runs pass (about 4,560 transactions compared, no scoreboard mismatch, no checker violation),
-and two demo tests fail on purpose. They demonstrate an RTL bug found in the arbiter: a client with the dynamic
-priority 0 is dropped from the priority list (`single_sort.sv` inserts a value only if it is larger than the cleared value 0),
-see the report, section 9.
+`bash run_all.sh` runs 30 simulations in the course environment (Icarus Verilog 12.0, Python 3.12, cocotb 2.0.0, pyuvm 4.0.1,
+pyvsc 0.8.8): 19 functional runs pass (4,275 transactions compared, no scoreboard mismatch, no checker violation), two demo
+tests fail on purpose, and nine inverse tests are detected: seven mutated copies of the RTL with one bug each for the
+arbitration checkers, a wrong CRC polynomial and a faulty reference model (the scoreboard has to fail). The seed of every run and
+the tool versions are stored in `assignment/marb/src/tb/results`, a run is repeated with `COCOTB_RANDOM_SEED=<seed>`.
+
+The demo tests demonstrate an RTL bug found in the arbiter: a client with the dynamic priority 0 is dropped from the priority
+list (`single_sort.sv` inserts a value only if it is larger than the cleared value 0), see the report, section 9.

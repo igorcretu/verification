@@ -49,14 +49,14 @@ TYPE covergroup_trans_kind : 45.00%
     CVP trans_op : 100.00%
     Bins:
         RD : 20
-        WR : 35
+        WR : 34
     CVP trans_slverr : 50.00%
     Bins:
-        NO_ERROR : 55
+        NO_ERROR : 54
         ERROR : 0
     CVP trans_addr : 12.50%
     Bins:
-        trans_addr[0] : 55
+        trans_addr[0] : 54
         trans_addr[1] : 0
         trans_addr[2] : 0
         trans_addr[3] : 0
@@ -74,7 +74,7 @@ TYPE covergroup_trans_kind : 45.00%
         <RD,trans_addr[5]> : 0
         <RD,trans_addr[6]> : 0
         <RD,trans_addr[7]> : 0
-        <WR,trans_addr[0]> : 35
+        <WR,trans_addr[0]> : 34
         <WR,trans_addr[1]> : 0
         <WR,trans_addr[2]> : 0
         <WR,trans_addr[3]> : 0
@@ -86,20 +86,20 @@ TYPE covergroup_trans_kind : 45.00%
     Bins:
         <RD,NO_ERROR> : 20
         <RD,ERROR> : 0
-        <WR,NO_ERROR> : 35
+        <WR,NO_ERROR> : 34
         <WR,ERROR> : 0
     INST uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_kind : 45.00%
         CVP trans_op : 100.00%
         Bins:
             RD : 20
-            WR : 35
+            WR : 34
         CVP trans_slverr : 50.00%
         Bins:
-            NO_ERROR : 55
+            NO_ERROR : 54
             ERROR : 0
         CVP trans_addr : 12.50%
         Bins:
-            trans_addr[0] : 55
+            trans_addr[0] : 54
             trans_addr[1] : 0
             trans_addr[2] : 0
             trans_addr[3] : 0
@@ -117,7 +117,7 @@ TYPE covergroup_trans_kind : 45.00%
             <RD,trans_addr[5]> : 0
             <RD,trans_addr[6]> : 0
             <RD,trans_addr[7]> : 0
-            <WR,trans_addr[0]> : 35
+            <WR,trans_addr[0]> : 34
             <WR,trans_addr[1]> : 0
             <WR,trans_addr[2]> : 0
             <WR,trans_addr[3]> : 0
@@ -129,645 +129,645 @@ TYPE covergroup_trans_kind : 45.00%
         Bins:
             <RD,NO_ERROR> : 20
             <RD,ERROR> : 0
-            <WR,NO_ERROR> : 35
+            <WR,NO_ERROR> : 34
             <WR,ERROR> : 0
 TYPE covergroup_trans_data : 96.88%
     CVP trans_bitno : 100.00%
     Bins:
-        trans_bitno[0] : 55
-        trans_bitno[1] : 55
-        trans_bitno[2] : 55
-        trans_bitno[3] : 55
-        trans_bitno[4] : 55
-        trans_bitno[5] : 55
-        trans_bitno[6] : 55
-        trans_bitno[7] : 55
-        trans_bitno[8] : 55
-        trans_bitno[9] : 55
-        trans_bitno[10] : 55
-        trans_bitno[11] : 55
-        trans_bitno[12] : 55
-        trans_bitno[13] : 55
-        trans_bitno[14] : 55
-        trans_bitno[15] : 55
-        trans_bitno[16] : 55
-        trans_bitno[17] : 55
-        trans_bitno[18] : 55
-        trans_bitno[19] : 55
-        trans_bitno[20] : 55
-        trans_bitno[21] : 55
-        trans_bitno[22] : 55
-        trans_bitno[23] : 55
-        trans_bitno[24] : 55
-        trans_bitno[25] : 55
-        trans_bitno[26] : 55
-        trans_bitno[27] : 55
-        trans_bitno[28] : 55
-        trans_bitno[29] : 55
-        trans_bitno[30] : 55
-        trans_bitno[31] : 55
+        trans_bitno[0] : 54
+        trans_bitno[1] : 54
+        trans_bitno[2] : 54
+        trans_bitno[3] : 54
+        trans_bitno[4] : 54
+        trans_bitno[5] : 54
+        trans_bitno[6] : 54
+        trans_bitno[7] : 54
+        trans_bitno[8] : 54
+        trans_bitno[9] : 54
+        trans_bitno[10] : 54
+        trans_bitno[11] : 54
+        trans_bitno[12] : 54
+        trans_bitno[13] : 54
+        trans_bitno[14] : 54
+        trans_bitno[15] : 54
+        trans_bitno[16] : 54
+        trans_bitno[17] : 54
+        trans_bitno[18] : 54
+        trans_bitno[19] : 54
+        trans_bitno[20] : 54
+        trans_bitno[21] : 54
+        trans_bitno[22] : 54
+        trans_bitno[23] : 54
+        trans_bitno[24] : 54
+        trans_bitno[25] : 54
+        trans_bitno[26] : 54
+        trans_bitno[27] : 54
+        trans_bitno[28] : 54
+        trans_bitno[29] : 54
+        trans_bitno[30] : 54
+        trans_bitno[31] : 54
     CVP trans_data : 100.00%
     Bins:
-        ZERO : 1443
-        ONE : 317
+        ZERO : 1431
+        ONE : 297
     CVP trans_data_type : 100.00%
     Bins:
         RD : 640
-        WR : 1120
+        WR : 1088
     CROSS cross_data_bits_type : 87.50%
     Bins:
-        <trans_bitno[0],RD,ZERO> : 5
-        <trans_bitno[0],RD,ONE> : 15
-        <trans_bitno[0],WR,ZERO> : 20
-        <trans_bitno[0],WR,ONE> : 15
-        <trans_bitno[1],RD,ZERO> : 10
-        <trans_bitno[1],RD,ONE> : 10
-        <trans_bitno[1],WR,ZERO> : 18
-        <trans_bitno[1],WR,ONE> : 17
+        <trans_bitno[0],RD,ZERO> : 8
+        <trans_bitno[0],RD,ONE> : 12
+        <trans_bitno[0],WR,ZERO> : 22
+        <trans_bitno[0],WR,ONE> : 12
+        <trans_bitno[1],RD,ZERO> : 9
+        <trans_bitno[1],RD,ONE> : 11
+        <trans_bitno[1],WR,ZERO> : 14
+        <trans_bitno[1],WR,ONE> : 20
         <trans_bitno[2],RD,ZERO> : 16
         <trans_bitno[2],RD,ONE> : 4
-        <trans_bitno[2],WR,ZERO> : 31
+        <trans_bitno[2],WR,ZERO> : 30
         <trans_bitno[2],WR,ONE> : 4
         <trans_bitno[3],RD,ZERO> : 15
         <trans_bitno[3],RD,ONE> : 5
-        <trans_bitno[3],WR,ZERO> : 30
+        <trans_bitno[3],WR,ZERO> : 29
         <trans_bitno[3],WR,ONE> : 5
         <trans_bitno[4],RD,ZERO> : 15
         <trans_bitno[4],RD,ONE> : 5
-        <trans_bitno[4],WR,ZERO> : 30
+        <trans_bitno[4],WR,ZERO> : 29
         <trans_bitno[4],WR,ONE> : 5
         <trans_bitno[5],RD,ZERO> : 16
         <trans_bitno[5],RD,ONE> : 4
-        <trans_bitno[5],WR,ZERO> : 31
+        <trans_bitno[5],WR,ZERO> : 30
         <trans_bitno[5],WR,ONE> : 4
-        <trans_bitno[6],RD,ZERO> : 14
-        <trans_bitno[6],RD,ONE> : 6
-        <trans_bitno[6],WR,ZERO> : 29
-        <trans_bitno[6],WR,ONE> : 6
-        <trans_bitno[7],RD,ZERO> : 11
-        <trans_bitno[7],RD,ONE> : 9
-        <trans_bitno[7],WR,ZERO> : 26
-        <trans_bitno[7],WR,ONE> : 9
+        <trans_bitno[6],RD,ZERO> : 17
+        <trans_bitno[6],RD,ONE> : 3
+        <trans_bitno[6],WR,ZERO> : 31
+        <trans_bitno[6],WR,ONE> : 3
+        <trans_bitno[7],RD,ZERO> : 16
+        <trans_bitno[7],RD,ONE> : 4
+        <trans_bitno[7],WR,ZERO> : 30
+        <trans_bitno[7],WR,ONE> : 4
         <trans_bitno[8],RD,ZERO> : 14
         <trans_bitno[8],RD,ONE> : 6
-        <trans_bitno[8],WR,ZERO> : 29
+        <trans_bitno[8],WR,ZERO> : 28
         <trans_bitno[8],WR,ONE> : 6
-        <trans_bitno[9],RD,ZERO> : 12
-        <trans_bitno[9],RD,ONE> : 8
-        <trans_bitno[9],WR,ZERO> : 27
-        <trans_bitno[9],WR,ONE> : 8
-        <trans_bitno[10],RD,ZERO> : 14
-        <trans_bitno[10],RD,ONE> : 6
-        <trans_bitno[10],WR,ZERO> : 29
-        <trans_bitno[10],WR,ONE> : 6
-        <trans_bitno[11],RD,ZERO> : 16
-        <trans_bitno[11],RD,ONE> : 4
-        <trans_bitno[11],WR,ZERO> : 31
-        <trans_bitno[11],WR,ONE> : 4
-        <trans_bitno[12],RD,ZERO> : 14
-        <trans_bitno[12],RD,ONE> : 6
+        <trans_bitno[9],RD,ZERO> : 16
+        <trans_bitno[9],RD,ONE> : 4
+        <trans_bitno[9],WR,ZERO> : 30
+        <trans_bitno[9],WR,ONE> : 4
+        <trans_bitno[10],RD,ZERO> : 12
+        <trans_bitno[10],RD,ONE> : 8
+        <trans_bitno[10],WR,ZERO> : 26
+        <trans_bitno[10],WR,ONE> : 8
+        <trans_bitno[11],RD,ZERO> : 15
+        <trans_bitno[11],RD,ONE> : 5
+        <trans_bitno[11],WR,ZERO> : 29
+        <trans_bitno[11],WR,ONE> : 5
+        <trans_bitno[12],RD,ZERO> : 15
+        <trans_bitno[12],RD,ONE> : 5
         <trans_bitno[12],WR,ZERO> : 29
-        <trans_bitno[12],WR,ONE> : 6
-        <trans_bitno[13],RD,ZERO> : 14
-        <trans_bitno[13],RD,ONE> : 6
-        <trans_bitno[13],WR,ZERO> : 29
-        <trans_bitno[13],WR,ONE> : 6
-        <trans_bitno[14],RD,ZERO> : 15
-        <trans_bitno[14],RD,ONE> : 5
-        <trans_bitno[14],WR,ZERO> : 30
-        <trans_bitno[14],WR,ONE> : 5
-        <trans_bitno[15],RD,ZERO> : 11
-        <trans_bitno[15],RD,ONE> : 9
-        <trans_bitno[15],WR,ZERO> : 26
-        <trans_bitno[15],WR,ONE> : 9
+        <trans_bitno[12],WR,ONE> : 5
+        <trans_bitno[13],RD,ZERO> : 12
+        <trans_bitno[13],RD,ONE> : 8
+        <trans_bitno[13],WR,ZERO> : 26
+        <trans_bitno[13],WR,ONE> : 8
+        <trans_bitno[14],RD,ZERO> : 13
+        <trans_bitno[14],RD,ONE> : 7
+        <trans_bitno[14],WR,ZERO> : 27
+        <trans_bitno[14],WR,ONE> : 7
+        <trans_bitno[15],RD,ZERO> : 14
+        <trans_bitno[15],RD,ONE> : 6
+        <trans_bitno[15],WR,ZERO> : 28
+        <trans_bitno[15],WR,ONE> : 6
         <trans_bitno[16],RD,ZERO> : 13
         <trans_bitno[16],RD,ONE> : 7
-        <trans_bitno[16],WR,ZERO> : 28
+        <trans_bitno[16],WR,ZERO> : 27
         <trans_bitno[16],WR,ONE> : 7
-        <trans_bitno[17],RD,ZERO> : 14
-        <trans_bitno[17],RD,ONE> : 6
-        <trans_bitno[17],WR,ZERO> : 29
-        <trans_bitno[17],WR,ONE> : 6
+        <trans_bitno[17],RD,ZERO> : 12
+        <trans_bitno[17],RD,ONE> : 8
+        <trans_bitno[17],WR,ZERO> : 26
+        <trans_bitno[17],WR,ONE> : 8
         <trans_bitno[18],RD,ZERO> : 16
         <trans_bitno[18],RD,ONE> : 4
-        <trans_bitno[18],WR,ZERO> : 31
+        <trans_bitno[18],WR,ZERO> : 30
         <trans_bitno[18],WR,ONE> : 4
-        <trans_bitno[19],RD,ZERO> : 15
-        <trans_bitno[19],RD,ONE> : 5
-        <trans_bitno[19],WR,ZERO> : 30
-        <trans_bitno[19],WR,ONE> : 5
-        <trans_bitno[20],RD,ZERO> : 16
-        <trans_bitno[20],RD,ONE> : 4
+        <trans_bitno[19],RD,ZERO> : 14
+        <trans_bitno[19],RD,ONE> : 6
+        <trans_bitno[19],WR,ZERO> : 28
+        <trans_bitno[19],WR,ONE> : 6
+        <trans_bitno[20],RD,ZERO> : 17
+        <trans_bitno[20],RD,ONE> : 3
         <trans_bitno[20],WR,ZERO> : 31
-        <trans_bitno[20],WR,ONE> : 4
-        <trans_bitno[21],RD,ZERO> : 13
-        <trans_bitno[21],RD,ONE> : 7
-        <trans_bitno[21],WR,ZERO> : 28
-        <trans_bitno[21],WR,ONE> : 7
-        <trans_bitno[22],RD,ZERO> : 13
-        <trans_bitno[22],RD,ONE> : 7
+        <trans_bitno[20],WR,ONE> : 3
+        <trans_bitno[21],RD,ZERO> : 11
+        <trans_bitno[21],RD,ONE> : 9
+        <trans_bitno[21],WR,ZERO> : 25
+        <trans_bitno[21],WR,ONE> : 9
+        <trans_bitno[22],RD,ZERO> : 14
+        <trans_bitno[22],RD,ONE> : 6
         <trans_bitno[22],WR,ZERO> : 28
-        <trans_bitno[22],WR,ONE> : 7
-        <trans_bitno[23],RD,ZERO> : 13
-        <trans_bitno[23],RD,ONE> : 7
-        <trans_bitno[23],WR,ZERO> : 28
-        <trans_bitno[23],WR,ONE> : 7
+        <trans_bitno[22],WR,ONE> : 6
+        <trans_bitno[23],RD,ZERO> : 16
+        <trans_bitno[23],RD,ONE> : 4
+        <trans_bitno[23],WR,ZERO> : 30
+        <trans_bitno[23],WR,ONE> : 4
         <trans_bitno[24],RD,ZERO> : 20
         <trans_bitno[24],RD,ONE> : 0
-        <trans_bitno[24],WR,ZERO> : 35
+        <trans_bitno[24],WR,ZERO> : 34
         <trans_bitno[24],WR,ONE> : 0
         <trans_bitno[25],RD,ZERO> : 20
         <trans_bitno[25],RD,ONE> : 0
-        <trans_bitno[25],WR,ZERO> : 35
+        <trans_bitno[25],WR,ZERO> : 34
         <trans_bitno[25],WR,ONE> : 0
         <trans_bitno[26],RD,ZERO> : 20
         <trans_bitno[26],RD,ONE> : 0
-        <trans_bitno[26],WR,ZERO> : 35
+        <trans_bitno[26],WR,ZERO> : 34
         <trans_bitno[26],WR,ONE> : 0
         <trans_bitno[27],RD,ZERO> : 20
         <trans_bitno[27],RD,ONE> : 0
-        <trans_bitno[27],WR,ZERO> : 35
+        <trans_bitno[27],WR,ZERO> : 34
         <trans_bitno[27],WR,ONE> : 0
         <trans_bitno[28],RD,ZERO> : 20
         <trans_bitno[28],RD,ONE> : 0
-        <trans_bitno[28],WR,ZERO> : 35
+        <trans_bitno[28],WR,ZERO> : 34
         <trans_bitno[28],WR,ONE> : 0
         <trans_bitno[29],RD,ZERO> : 20
         <trans_bitno[29],RD,ONE> : 0
-        <trans_bitno[29],WR,ZERO> : 35
+        <trans_bitno[29],WR,ZERO> : 34
         <trans_bitno[29],WR,ONE> : 0
         <trans_bitno[30],RD,ZERO> : 20
         <trans_bitno[30],RD,ONE> : 0
-        <trans_bitno[30],WR,ZERO> : 35
+        <trans_bitno[30],WR,ZERO> : 34
         <trans_bitno[30],WR,ONE> : 0
         <trans_bitno[31],RD,ZERO> : 20
         <trans_bitno[31],RD,ONE> : 0
-        <trans_bitno[31],WR,ZERO> : 35
+        <trans_bitno[31],WR,ZERO> : 34
         <trans_bitno[31],WR,ONE> : 0
     INST uvm_test_top.marb_tb_env.apb_agent.coverage.cg_trans_data : 96.88%
         CVP trans_bitno : 100.00%
         Bins:
-            trans_bitno[0] : 55
-            trans_bitno[1] : 55
-            trans_bitno[2] : 55
-            trans_bitno[3] : 55
-            trans_bitno[4] : 55
-            trans_bitno[5] : 55
-            trans_bitno[6] : 55
-            trans_bitno[7] : 55
-            trans_bitno[8] : 55
-            trans_bitno[9] : 55
-            trans_bitno[10] : 55
-            trans_bitno[11] : 55
-            trans_bitno[12] : 55
-            trans_bitno[13] : 55
-            trans_bitno[14] : 55
-            trans_bitno[15] : 55
-            trans_bitno[16] : 55
-            trans_bitno[17] : 55
-            trans_bitno[18] : 55
-            trans_bitno[19] : 55
-            trans_bitno[20] : 55
-            trans_bitno[21] : 55
-            trans_bitno[22] : 55
-            trans_bitno[23] : 55
-            trans_bitno[24] : 55
-            trans_bitno[25] : 55
-            trans_bitno[26] : 55
-            trans_bitno[27] : 55
-            trans_bitno[28] : 55
-            trans_bitno[29] : 55
-            trans_bitno[30] : 55
-            trans_bitno[31] : 55
+            trans_bitno[0] : 54
+            trans_bitno[1] : 54
+            trans_bitno[2] : 54
+            trans_bitno[3] : 54
+            trans_bitno[4] : 54
+            trans_bitno[5] : 54
+            trans_bitno[6] : 54
+            trans_bitno[7] : 54
+            trans_bitno[8] : 54
+            trans_bitno[9] : 54
+            trans_bitno[10] : 54
+            trans_bitno[11] : 54
+            trans_bitno[12] : 54
+            trans_bitno[13] : 54
+            trans_bitno[14] : 54
+            trans_bitno[15] : 54
+            trans_bitno[16] : 54
+            trans_bitno[17] : 54
+            trans_bitno[18] : 54
+            trans_bitno[19] : 54
+            trans_bitno[20] : 54
+            trans_bitno[21] : 54
+            trans_bitno[22] : 54
+            trans_bitno[23] : 54
+            trans_bitno[24] : 54
+            trans_bitno[25] : 54
+            trans_bitno[26] : 54
+            trans_bitno[27] : 54
+            trans_bitno[28] : 54
+            trans_bitno[29] : 54
+            trans_bitno[30] : 54
+            trans_bitno[31] : 54
         CVP trans_data : 100.00%
         Bins:
-            ZERO : 1443
-            ONE : 317
+            ZERO : 1431
+            ONE : 297
         CVP trans_data_type : 100.00%
         Bins:
             RD : 640
-            WR : 1120
+            WR : 1088
         CROSS cross_data_bits_type : 87.50%
         Bins:
-            <trans_bitno[0],RD,ZERO> : 5
-            <trans_bitno[0],RD,ONE> : 15
-            <trans_bitno[0],WR,ZERO> : 20
-            <trans_bitno[0],WR,ONE> : 15
-            <trans_bitno[1],RD,ZERO> : 10
-            <trans_bitno[1],RD,ONE> : 10
-            <trans_bitno[1],WR,ZERO> : 18
-            <trans_bitno[1],WR,ONE> : 17
+            <trans_bitno[0],RD,ZERO> : 8
+            <trans_bitno[0],RD,ONE> : 12
+            <trans_bitno[0],WR,ZERO> : 22
+            <trans_bitno[0],WR,ONE> : 12
+            <trans_bitno[1],RD,ZERO> : 9
+            <trans_bitno[1],RD,ONE> : 11
+            <trans_bitno[1],WR,ZERO> : 14
+            <trans_bitno[1],WR,ONE> : 20
             <trans_bitno[2],RD,ZERO> : 16
             <trans_bitno[2],RD,ONE> : 4
-            <trans_bitno[2],WR,ZERO> : 31
+            <trans_bitno[2],WR,ZERO> : 30
             <trans_bitno[2],WR,ONE> : 4
             <trans_bitno[3],RD,ZERO> : 15
             <trans_bitno[3],RD,ONE> : 5
-            <trans_bitno[3],WR,ZERO> : 30
+            <trans_bitno[3],WR,ZERO> : 29
             <trans_bitno[3],WR,ONE> : 5
             <trans_bitno[4],RD,ZERO> : 15
             <trans_bitno[4],RD,ONE> : 5
-            <trans_bitno[4],WR,ZERO> : 30
+            <trans_bitno[4],WR,ZERO> : 29
             <trans_bitno[4],WR,ONE> : 5
             <trans_bitno[5],RD,ZERO> : 16
             <trans_bitno[5],RD,ONE> : 4
-            <trans_bitno[5],WR,ZERO> : 31
+            <trans_bitno[5],WR,ZERO> : 30
             <trans_bitno[5],WR,ONE> : 4
-            <trans_bitno[6],RD,ZERO> : 14
-            <trans_bitno[6],RD,ONE> : 6
-            <trans_bitno[6],WR,ZERO> : 29
-            <trans_bitno[6],WR,ONE> : 6
-            <trans_bitno[7],RD,ZERO> : 11
-            <trans_bitno[7],RD,ONE> : 9
-            <trans_bitno[7],WR,ZERO> : 26
-            <trans_bitno[7],WR,ONE> : 9
+            <trans_bitno[6],RD,ZERO> : 17
+            <trans_bitno[6],RD,ONE> : 3
+            <trans_bitno[6],WR,ZERO> : 31
+            <trans_bitno[6],WR,ONE> : 3
+            <trans_bitno[7],RD,ZERO> : 16
+            <trans_bitno[7],RD,ONE> : 4
+            <trans_bitno[7],WR,ZERO> : 30
+            <trans_bitno[7],WR,ONE> : 4
             <trans_bitno[8],RD,ZERO> : 14
             <trans_bitno[8],RD,ONE> : 6
-            <trans_bitno[8],WR,ZERO> : 29
+            <trans_bitno[8],WR,ZERO> : 28
             <trans_bitno[8],WR,ONE> : 6
-            <trans_bitno[9],RD,ZERO> : 12
-            <trans_bitno[9],RD,ONE> : 8
-            <trans_bitno[9],WR,ZERO> : 27
-            <trans_bitno[9],WR,ONE> : 8
-            <trans_bitno[10],RD,ZERO> : 14
-            <trans_bitno[10],RD,ONE> : 6
-            <trans_bitno[10],WR,ZERO> : 29
-            <trans_bitno[10],WR,ONE> : 6
-            <trans_bitno[11],RD,ZERO> : 16
-            <trans_bitno[11],RD,ONE> : 4
-            <trans_bitno[11],WR,ZERO> : 31
-            <trans_bitno[11],WR,ONE> : 4
-            <trans_bitno[12],RD,ZERO> : 14
-            <trans_bitno[12],RD,ONE> : 6
+            <trans_bitno[9],RD,ZERO> : 16
+            <trans_bitno[9],RD,ONE> : 4
+            <trans_bitno[9],WR,ZERO> : 30
+            <trans_bitno[9],WR,ONE> : 4
+            <trans_bitno[10],RD,ZERO> : 12
+            <trans_bitno[10],RD,ONE> : 8
+            <trans_bitno[10],WR,ZERO> : 26
+            <trans_bitno[10],WR,ONE> : 8
+            <trans_bitno[11],RD,ZERO> : 15
+            <trans_bitno[11],RD,ONE> : 5
+            <trans_bitno[11],WR,ZERO> : 29
+            <trans_bitno[11],WR,ONE> : 5
+            <trans_bitno[12],RD,ZERO> : 15
+            <trans_bitno[12],RD,ONE> : 5
             <trans_bitno[12],WR,ZERO> : 29
-            <trans_bitno[12],WR,ONE> : 6
-            <trans_bitno[13],RD,ZERO> : 14
-            <trans_bitno[13],RD,ONE> : 6
-            <trans_bitno[13],WR,ZERO> : 29
-            <trans_bitno[13],WR,ONE> : 6
-            <trans_bitno[14],RD,ZERO> : 15
-            <trans_bitno[14],RD,ONE> : 5
-            <trans_bitno[14],WR,ZERO> : 30
-            <trans_bitno[14],WR,ONE> : 5
-            <trans_bitno[15],RD,ZERO> : 11
-            <trans_bitno[15],RD,ONE> : 9
-            <trans_bitno[15],WR,ZERO> : 26
-            <trans_bitno[15],WR,ONE> : 9
+            <trans_bitno[12],WR,ONE> : 5
+            <trans_bitno[13],RD,ZERO> : 12
+            <trans_bitno[13],RD,ONE> : 8
+            <trans_bitno[13],WR,ZERO> : 26
+            <trans_bitno[13],WR,ONE> : 8
+            <trans_bitno[14],RD,ZERO> : 13
+            <trans_bitno[14],RD,ONE> : 7
+            <trans_bitno[14],WR,ZERO> : 27
+            <trans_bitno[14],WR,ONE> : 7
+            <trans_bitno[15],RD,ZERO> : 14
+            <trans_bitno[15],RD,ONE> : 6
+            <trans_bitno[15],WR,ZERO> : 28
+            <trans_bitno[15],WR,ONE> : 6
             <trans_bitno[16],RD,ZERO> : 13
             <trans_bitno[16],RD,ONE> : 7
-            <trans_bitno[16],WR,ZERO> : 28
+            <trans_bitno[16],WR,ZERO> : 27
             <trans_bitno[16],WR,ONE> : 7
-            <trans_bitno[17],RD,ZERO> : 14
-            <trans_bitno[17],RD,ONE> : 6
-            <trans_bitno[17],WR,ZERO> : 29
-            <trans_bitno[17],WR,ONE> : 6
+            <trans_bitno[17],RD,ZERO> : 12
+            <trans_bitno[17],RD,ONE> : 8
+            <trans_bitno[17],WR,ZERO> : 26
+            <trans_bitno[17],WR,ONE> : 8
             <trans_bitno[18],RD,ZERO> : 16
             <trans_bitno[18],RD,ONE> : 4
-            <trans_bitno[18],WR,ZERO> : 31
+            <trans_bitno[18],WR,ZERO> : 30
             <trans_bitno[18],WR,ONE> : 4
-            <trans_bitno[19],RD,ZERO> : 15
-            <trans_bitno[19],RD,ONE> : 5
-            <trans_bitno[19],WR,ZERO> : 30
-            <trans_bitno[19],WR,ONE> : 5
-            <trans_bitno[20],RD,ZERO> : 16
-            <trans_bitno[20],RD,ONE> : 4
+            <trans_bitno[19],RD,ZERO> : 14
+            <trans_bitno[19],RD,ONE> : 6
+            <trans_bitno[19],WR,ZERO> : 28
+            <trans_bitno[19],WR,ONE> : 6
+            <trans_bitno[20],RD,ZERO> : 17
+            <trans_bitno[20],RD,ONE> : 3
             <trans_bitno[20],WR,ZERO> : 31
-            <trans_bitno[20],WR,ONE> : 4
-            <trans_bitno[21],RD,ZERO> : 13
-            <trans_bitno[21],RD,ONE> : 7
-            <trans_bitno[21],WR,ZERO> : 28
-            <trans_bitno[21],WR,ONE> : 7
-            <trans_bitno[22],RD,ZERO> : 13
-            <trans_bitno[22],RD,ONE> : 7
+            <trans_bitno[20],WR,ONE> : 3
+            <trans_bitno[21],RD,ZERO> : 11
+            <trans_bitno[21],RD,ONE> : 9
+            <trans_bitno[21],WR,ZERO> : 25
+            <trans_bitno[21],WR,ONE> : 9
+            <trans_bitno[22],RD,ZERO> : 14
+            <trans_bitno[22],RD,ONE> : 6
             <trans_bitno[22],WR,ZERO> : 28
-            <trans_bitno[22],WR,ONE> : 7
-            <trans_bitno[23],RD,ZERO> : 13
-            <trans_bitno[23],RD,ONE> : 7
-            <trans_bitno[23],WR,ZERO> : 28
-            <trans_bitno[23],WR,ONE> : 7
+            <trans_bitno[22],WR,ONE> : 6
+            <trans_bitno[23],RD,ZERO> : 16
+            <trans_bitno[23],RD,ONE> : 4
+            <trans_bitno[23],WR,ZERO> : 30
+            <trans_bitno[23],WR,ONE> : 4
             <trans_bitno[24],RD,ZERO> : 20
             <trans_bitno[24],RD,ONE> : 0
-            <trans_bitno[24],WR,ZERO> : 35
+            <trans_bitno[24],WR,ZERO> : 34
             <trans_bitno[24],WR,ONE> : 0
             <trans_bitno[25],RD,ZERO> : 20
             <trans_bitno[25],RD,ONE> : 0
-            <trans_bitno[25],WR,ZERO> : 35
+            <trans_bitno[25],WR,ZERO> : 34
             <trans_bitno[25],WR,ONE> : 0
             <trans_bitno[26],RD,ZERO> : 20
             <trans_bitno[26],RD,ONE> : 0
-            <trans_bitno[26],WR,ZERO> : 35
+            <trans_bitno[26],WR,ZERO> : 34
             <trans_bitno[26],WR,ONE> : 0
             <trans_bitno[27],RD,ZERO> : 20
             <trans_bitno[27],RD,ONE> : 0
-            <trans_bitno[27],WR,ZERO> : 35
+            <trans_bitno[27],WR,ZERO> : 34
             <trans_bitno[27],WR,ONE> : 0
             <trans_bitno[28],RD,ZERO> : 20
             <trans_bitno[28],RD,ONE> : 0
-            <trans_bitno[28],WR,ZERO> : 35
+            <trans_bitno[28],WR,ZERO> : 34
             <trans_bitno[28],WR,ONE> : 0
             <trans_bitno[29],RD,ZERO> : 20
             <trans_bitno[29],RD,ONE> : 0
-            <trans_bitno[29],WR,ZERO> : 35
+            <trans_bitno[29],WR,ZERO> : 34
             <trans_bitno[29],WR,ONE> : 0
             <trans_bitno[30],RD,ZERO> : 20
             <trans_bitno[30],RD,ONE> : 0
-            <trans_bitno[30],WR,ZERO> : 35
+            <trans_bitno[30],WR,ZERO> : 34
             <trans_bitno[30],WR,ONE> : 0
             <trans_bitno[31],RD,ZERO> : 20
             <trans_bitno[31],RD,ONE> : 0
-            <trans_bitno[31],WR,ZERO> : 35
+            <trans_bitno[31],WR,ZERO> : 34
             <trans_bitno[31],WR,ONE> : 0
 TYPE covergroup_fulltrans : 100.00%
     CVP fulltrans_access : 100.00%
     Bins:
-        RD : 132
-        WR : 132
+        RD : 130
+        WR : 160
     CVP fulltrans_addr : 100.00%
     Bins:
-        low : 98
-        med : 94
-        high : 72
+        low : 94
+        med : 104
+        high : 92
     CVP fulltrans_data : 100.00%
     Bins:
-        low : 92
-        med : 76
-        high : 96
+        low : 78
+        med : 104
+        high : 108
     CROSS fulltrans_cross : 100.00%
     Bins:
         <RD,low,low> : 16
-        <RD,low,med> : 12
-        <RD,low,high> : 14
-        <RD,med,low> : 18
+        <RD,low,med> : 14
+        <RD,low,high> : 20
+        <RD,med,low> : 14
         <RD,med,med> : 10
         <RD,med,high> : 18
-        <RD,high,low> : 18
-        <RD,high,med> : 12
+        <RD,high,low> : 14
+        <RD,high,med> : 10
         <RD,high,high> : 14
-        <WR,low,low> : 16
-        <WR,low,med> : 18
-        <WR,low,high> : 22
+        <WR,low,low> : 8
+        <WR,low,med> : 22
+        <WR,low,high> : 14
         <WR,med,low> : 14
-        <WR,med,med> : 16
-        <WR,med,high> : 18
-        <WR,high,low> : 10
-        <WR,high,med> : 8
-        <WR,high,high> : 10
-    INST uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage.cg_fulltrans : 98.61%
+        <WR,med,med> : 22
+        <WR,med,high> : 26
+        <WR,high,low> : 12
+        <WR,high,med> : 26
+        <WR,high,high> : 16
+    INST uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage.cg_fulltrans : 100.00%
         CVP fulltrans_access : 100.00%
         Bins:
-            RD : 25
-            WR : 21
+            RD : 15
+            WR : 29
         CVP fulltrans_addr : 100.00%
-        Bins:
-            low : 16
-            med : 18
-            high : 12
-        CVP fulltrans_data : 100.00%
         Bins:
             low : 13
-            med : 14
-            high : 19
-        CROSS fulltrans_cross : 94.44%
-        Bins:
-            <RD,low,low> : 3
-            <RD,low,med> : 1
-            <RD,low,high> : 3
-            <RD,med,low> : 2
-            <RD,med,med> : 2
-            <RD,med,high> : 5
-            <RD,high,low> : 3
-            <RD,high,med> : 2
-            <RD,high,high> : 4
-            <WR,low,low> : 2
-            <WR,low,med> : 4
-            <WR,low,high> : 3
-            <WR,med,low> : 3
-            <WR,med,med> : 4
-            <WR,med,high> : 2
-            <WR,high,low> : 0
-            <WR,high,med> : 1
-            <WR,high,high> : 2
-    INST uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_fulltrans : 95.83%
-        CVP fulltrans_access : 100.00%
-        Bins:
-            RD : 21
-            WR : 18
-        CVP fulltrans_addr : 100.00%
-        Bins:
-            low : 16
-            med : 14
-            high : 9
-        CVP fulltrans_data : 100.00%
-        Bins:
-            low : 17
-            med : 10
+            med : 19
             high : 12
-        CROSS fulltrans_cross : 83.33%
-        Bins:
-            <RD,low,low> : 2
-            <RD,low,med> : 2
-            <RD,low,high> : 2
-            <RD,med,low> : 5
-            <RD,med,med> : 1
-            <RD,med,high> : 2
-            <RD,high,low> : 5
-            <RD,high,med> : 2
-            <RD,high,high> : 0
-            <WR,low,low> : 2
-            <WR,low,med> : 3
-            <WR,low,high> : 5
-            <WR,med,low> : 1
-            <WR,med,med> : 2
-            <WR,med,high> : 3
-            <WR,high,low> : 2
-            <WR,high,med> : 0
-            <WR,high,high> : 0
-    INST uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage.cg_fulltrans : 100.00%
-        CVP fulltrans_access : 100.00%
-        Bins:
-            RD : 20
-            WR : 27
-        CVP fulltrans_addr : 100.00%
-        Bins:
-            low : 17
-            med : 15
-            high : 15
         CVP fulltrans_data : 100.00%
         Bins:
-            low : 16
-            med : 14
-            high : 17
+            low : 10
+            med : 18
+            high : 16
         CROSS fulltrans_cross : 100.00%
         Bins:
-            <RD,low,low> : 3
-            <RD,low,med> : 3
-            <RD,low,high> : 2
+            <RD,low,low> : 1
+            <RD,low,med> : 1
+            <RD,low,high> : 4
             <RD,med,low> : 2
             <RD,med,med> : 2
             <RD,med,high> : 2
             <RD,high,low> : 1
+            <RD,high,med> : 1
+            <RD,high,high> : 1
+            <WR,low,low> : 1
+            <WR,low,med> : 5
+            <WR,low,high> : 1
+            <WR,med,low> : 4
+            <WR,med,med> : 4
+            <WR,med,high> : 5
+            <WR,high,low> : 1
+            <WR,high,med> : 5
+            <WR,high,high> : 3
+    INST uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_fulltrans : 98.61%
+        CVP fulltrans_access : 100.00%
+        Bins:
+            RD : 25
+            WR : 32
+        CVP fulltrans_addr : 100.00%
+        Bins:
+            low : 22
+            med : 19
+            high : 16
+        CVP fulltrans_data : 100.00%
+        Bins:
+            low : 13
+            med : 23
+            high : 21
+        CROSS fulltrans_cross : 94.44%
+        Bins:
+            <RD,low,low> : 5
+            <RD,low,med> : 5
+            <RD,low,high> : 3
+            <RD,med,low> : 2
+            <RD,med,med> : 1
+            <RD,med,high> : 5
+            <RD,high,low> : 0
             <RD,high,med> : 2
-            <RD,high,high> : 3
-            <WR,low,low> : 4
-            <WR,low,med> : 2
+            <RD,high,high> : 2
+            <WR,low,low> : 2
+            <WR,low,med> : 4
             <WR,low,high> : 3
-            <WR,med,low> : 3
-            <WR,med,med> : 2
+            <WR,med,low> : 1
+            <WR,med,med> : 6
             <WR,med,high> : 4
             <WR,high,low> : 3
+            <WR,high,med> : 5
+            <WR,high,high> : 4
+    INST uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage.cg_fulltrans : 100.00%
+        CVP fulltrans_access : 100.00%
+        Bins:
+            RD : 25
+            WR : 19
+        CVP fulltrans_addr : 100.00%
+        Bins:
+            low : 12
+            med : 14
+            high : 18
+        CVP fulltrans_data : 100.00%
+        Bins:
+            low : 16
+            med : 11
+            high : 17
+        CROSS fulltrans_cross : 100.00%
+        Bins:
+            <RD,low,low> : 2
+            <RD,low,med> : 1
+            <RD,low,high> : 3
+            <RD,med,low> : 3
+            <RD,med,med> : 2
+            <RD,med,high> : 2
+            <RD,high,low> : 6
+            <RD,high,med> : 2
+            <RD,high,high> : 4
+            <WR,low,low> : 1
+            <WR,low,med> : 2
+            <WR,low,high> : 3
+            <WR,med,low> : 2
+            <WR,med,med> : 1
+            <WR,med,high> : 4
+            <WR,high,low> : 2
             <WR,high,med> : 3
-            <WR,high,high> : 3
+            <WR,high,high> : 1
     INST uvm_test_top.marb_tb_env.sdt_mif_agent.coverage.cg_fulltrans : 100.00%
         CVP fulltrans_access : 100.00%
         Bins:
-            RD : 66
-            WR : 66
+            RD : 65
+            WR : 80
         CVP fulltrans_addr : 100.00%
         Bins:
-            low : 49
-            med : 47
-            high : 36
+            low : 47
+            med : 52
+            high : 46
         CVP fulltrans_data : 100.00%
         Bins:
-            low : 46
-            med : 38
-            high : 48
+            low : 39
+            med : 52
+            high : 54
         CROSS fulltrans_cross : 100.00%
         Bins:
             <RD,low,low> : 8
-            <RD,low,med> : 6
-            <RD,low,high> : 7
-            <RD,med,low> : 9
+            <RD,low,med> : 7
+            <RD,low,high> : 10
+            <RD,med,low> : 7
             <RD,med,med> : 5
             <RD,med,high> : 9
-            <RD,high,low> : 9
-            <RD,high,med> : 6
+            <RD,high,low> : 7
+            <RD,high,med> : 5
             <RD,high,high> : 7
-            <WR,low,low> : 8
-            <WR,low,med> : 9
-            <WR,low,high> : 11
+            <WR,low,low> : 4
+            <WR,low,med> : 11
+            <WR,low,high> : 7
             <WR,med,low> : 7
-            <WR,med,med> : 8
-            <WR,med,high> : 9
-            <WR,high,low> : 5
-            <WR,high,med> : 4
-            <WR,high,high> : 5
+            <WR,med,med> : 11
+            <WR,med,high> : 13
+            <WR,high,low> : 6
+            <WR,high,med> : 13
+            <WR,high,high> : 8
 TYPE covergroup_delays : 75.00%
     CVP consumer_delay_rdwr1_ack1 : 75.00%
     Bins:
         0 : 0
-        [1,5] : 240
-        [6,15] : 23
+        [1,5] : 276
+        [6,15] : 13
         >15 : 1
     INST uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage.cg_delays : 50.00%
         CVP consumer_delay_rdwr1_ack1 : 50.00%
         Bins:
             0 : 0
-            [1,5] : 40
-            [6,15] : 6
+            [1,5] : 41
+            [6,15] : 3
             >15 : 0
-    INST uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_delays : 75.00%
-        CVP consumer_delay_rdwr1_ack1 : 75.00%
-        Bins:
-            0 : 0
-            [1,5] : 28
-            [6,15] : 10
-            >15 : 1
-    INST uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage.cg_delays : 50.00%
+    INST uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_delays : 50.00%
         CVP consumer_delay_rdwr1_ack1 : 50.00%
         Bins:
             0 : 0
-            [1,5] : 40
-            [6,15] : 7
+            [1,5] : 55
+            [6,15] : 2
             >15 : 0
+    INST uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage.cg_delays : 75.00%
+        CVP consumer_delay_rdwr1_ack1 : 75.00%
+        Bins:
+            0 : 0
+            [1,5] : 35
+            [6,15] : 8
+            >15 : 1
     INST uvm_test_top.marb_tb_env.sdt_mif_agent.coverage.cg_delays : 25.00%
         CVP consumer_delay_rdwr1_ack1 : 25.00%
         Bins:
             0 : 0
-            [1,5] : 132
+            [1,5] : 145
             [6,15] : 0
             >15 : 0
 TYPE covergroup_ssdt : 66.67%
     CVP cp_data : 66.67%
     Bins:
-        data_0 : 0
-        data_max : 1
-        data_others : 131
+        data_0 : 1
+        data_max : 0
+        data_others : 144
     INST uvm_test_top.marb_tb_env.ssdt_crc_agent.coverage.cg_ssdt : 66.67%
         CVP cp_data : 66.67%
         Bins:
-            data_0 : 0
-            data_max : 1
-            data_others : 131
-TYPE covergroup_marb_reg : 65.00%
+            data_0 : 1
+            data_max : 0
+            data_others : 144
+TYPE covergroup_marb_reg : 75.00%
     CVP cp_enable : 100.00%
     Bins:
         disabled : 1
         enabled : 9
     CVP cp_mode : 100.00%
     Bins:
-        static : 5
-        dynamic : 4
-    CVP cp_prio0 : 40.00%
+        static : 3
+        dynamic : 6
+    CVP cp_prio0 : 60.00%
     Bins:
         min : 0
-        low : 0
-        mid : 2
-        high : 2
+        low : 2
+        mid : 3
+        high : 1
         max : 0
-    CVP cp_prio1 : 60.00%
+    CVP cp_prio1 : 80.00%
     Bins:
         min : 0
         low : 1
         mid : 2
-        high : 1
-        max : 0
-    CVP cp_prio2 : 40.00%
+        high : 2
+        max : 1
+    CVP cp_prio2 : 60.00%
     Bins:
         min : 0
-        low : 0
-        mid : 1
-        high : 3
-        max : 0
+        low : 3
+        mid : 2
+        high : 0
+        max : 1
     CROSS cross_enable_mode : 50.00%
     Bins:
         <disabled,static> : 0
         <disabled,dynamic> : 0
-        <enabled,static> : 5
-        <enabled,dynamic> : 4
-    INST register_covergroup : 65.00%
+        <enabled,static> : 3
+        <enabled,dynamic> : 6
+    INST register_covergroup : 75.00%
         CVP cp_enable : 100.00%
         Bins:
             disabled : 1
             enabled : 9
         CVP cp_mode : 100.00%
         Bins:
-            static : 5
-            dynamic : 4
-        CVP cp_prio0 : 40.00%
+            static : 3
+            dynamic : 6
+        CVP cp_prio0 : 60.00%
         Bins:
             min : 0
-            low : 0
-            mid : 2
-            high : 2
+            low : 2
+            mid : 3
+            high : 1
             max : 0
-        CVP cp_prio1 : 60.00%
+        CVP cp_prio1 : 80.00%
         Bins:
             min : 0
             low : 1
             mid : 2
-            high : 1
-            max : 0
-        CVP cp_prio2 : 40.00%
+            high : 2
+            max : 1
+        CVP cp_prio2 : 60.00%
         Bins:
             min : 0
-            low : 0
-            mid : 1
-            high : 3
-            max : 0
+            low : 3
+            mid : 2
+            high : 0
+            max : 1
         CROSS cross_enable_mode : 50.00%
         Bins:
             <disabled,static> : 0
             <disabled,dynamic> : 0
-            <enabled,static> : 5
-            <enabled,dynamic> : 4
+            <enabled,static> : 3
+            <enabled,dynamic> : 6

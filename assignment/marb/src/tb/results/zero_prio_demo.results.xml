@@ -1,7 +1,7 @@
 <testsuites name="results">
   <testsuite name="all" package="all">
-    <property name="random_seed" value="1795960146" />
-    <testcase name="cl_marb_zero_prio_demo" classname="tests.cl_marb_zero_prio_demo" file="/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py" lineno="11" time="0.18247532844543457" sim_time_ns="52.0" ratio_time="284.97003097900716">
+    <property name="random_seed" value="1796065040" />
+    <testcase name="cl_marb_zero_prio_demo" classname="tests.cl_marb_zero_prio_demo" file="/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py" lineno="11" time="0.4361090660095215" sim_time_ns="168.0" ratio_time="385.22473641107956">
       <failure error_type="ValueError" error_msg="Can't convert LogicArray to int: it contains non-0/1 values" />
     </testcase>
   </testsuite>

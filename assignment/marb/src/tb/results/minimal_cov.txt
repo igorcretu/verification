@@ -477,7 +477,7 @@ TYPE covergroup_trans_data : 91.02%
             <trans_bitno[31],RD,ONE> : 0
             <trans_bitno[31],WR,ZERO> : 5
             <trans_bitno[31],WR,ONE> : 0
-TYPE covergroup_fulltrans : 54.17%
+TYPE covergroup_fulltrans : 62.50%
     CVP fulltrans_access : 100.00%
     Bins:
         RD : 4
@@ -487,16 +487,16 @@ TYPE covergroup_fulltrans : 54.17%
         low : 20
         med : 0
         high : 0
-    CVP fulltrans_data : 66.67%
+    CVP fulltrans_data : 100.00%
     Bins:
-        low : 0
+        low : 4
         med : 6
-        high : 14
+        high : 10
     CROSS fulltrans_cross : 16.67%
     Bins:
-        <RD,low,low> : 0
+        <RD,low,low> : 4
         <RD,low,med> : 0
-        <RD,low,high> : 4
+        <RD,low,high> : 0
         <RD,med,low> : 0
         <RD,med,med> : 0
         <RD,med,high> : 0
@@ -512,7 +512,7 @@ TYPE covergroup_fulltrans : 54.17%
         <WR,high,low> : 0
         <WR,high,med> : 0
         <WR,high,high> : 0
-    INST uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage.cg_fulltrans : 54.17%
+    INST uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage.cg_fulltrans : 62.50%
         CVP fulltrans_access : 100.00%
         Bins:
             RD : 1
@@ -522,16 +522,16 @@ TYPE covergroup_fulltrans : 54.17%
             low : 4
             med : 0
             high : 0
-        CVP fulltrans_data : 66.67%
+        CVP fulltrans_data : 100.00%
         Bins:
-            low : 0
+            low : 1
             med : 2
-            high : 2
+            high : 1
         CROSS fulltrans_cross : 16.67%
         Bins:
-            <RD,low,low> : 0
+            <RD,low,low> : 1
             <RD,low,med> : 0
-            <RD,low,high> : 1
+            <RD,low,high> : 0
             <RD,med,low> : 0
             <RD,med,med> : 0
             <RD,med,high> : 0
@@ -547,7 +547,7 @@ TYPE covergroup_fulltrans : 54.17%
             <WR,high,low> : 0
             <WR,high,med> : 0
             <WR,high,high> : 0
-    INST uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_fulltrans : 54.17%
+    INST uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage.cg_fulltrans : 62.50%
         CVP fulltrans_access : 100.00%
         Bins:
             RD : 1
@@ -557,16 +557,16 @@ TYPE covergroup_fulltrans : 54.17%
             low : 4
             med : 0
             high : 0
-        CVP fulltrans_data : 66.67%
+        CVP fulltrans_data : 100.00%
         Bins:
-            low : 0
+            low : 1
             med : 1
-            high : 3
+            high : 2
         CROSS fulltrans_cross : 16.67%
         Bins:
-            <RD,low,low> : 0
+            <RD,low,low> : 1
             <RD,low,med> : 0
-            <RD,low,high> : 1
+            <RD,low,high> : 0
             <RD,med,low> : 0
             <RD,med,med> : 0
             <RD,med,high> : 0
@@ -617,7 +617,7 @@ TYPE covergroup_fulltrans : 54.17%
             <WR,high,low> : 0
             <WR,high,med> : 0
             <WR,high,high> : 0
-    INST uvm_test_top.marb_tb_env.sdt_mif_agent.coverage.cg_fulltrans : 54.17%
+    INST uvm_test_top.marb_tb_env.sdt_mif_agent.coverage.cg_fulltrans : 62.50%
         CVP fulltrans_access : 100.00%
         Bins:
             RD : 2
@@ -627,16 +627,16 @@ TYPE covergroup_fulltrans : 54.17%
             low : 10
             med : 0
             high : 0
-        CVP fulltrans_data : 66.67%
+        CVP fulltrans_data : 100.00%
         Bins:
-            low : 0
+            low : 2
             med : 3
-            high : 7
+            high : 5
         CROSS fulltrans_cross : 16.67%
         Bins:
-            <RD,low,low> : 0
+            <RD,low,low> : 2
             <RD,low,med> : 0
-            <RD,low,high> : 2
+            <RD,low,high> : 0
             <RD,med,low> : 0
             <RD,med,med> : 0
             <RD,med,high> : 0

@@ -13,7 +13,7 @@ Everyone in the group should be able to answer for any part. Use the real result
 | 5:00-6:30 | **Checking (A5, A6, A7)** | Three levels: protocol assertions (SDT PR1-5), TLM ref model + scoreboard (CRC8), pin level timing checker ARB1-8. Why arbitration can not be checked at TLM level (monitor reports after the ack). |
 | 6:30-8:00 | **Results + coverage** | Regression table, merged coverage, what is not closable (enable==0 cross) and why. Effect of more transactions (A4). |
 | 8:00-9:00 | **Finding BUG-1** | A client with dynamic priority 0 is dropped from the priority list (`single_sort.sv` inserts only if `new_val > current_val`, sorters are cleared to 0). The arbiter selects an idle client, MIF address is X, the request is never served. Show `cl_marb_zero_prio_demo` (PR2 violation) and the Python sorter port (exactly the tuples with a zero fail). Also explain why the regression avoids priority 0 and which coverage bins this excludes. |
-| 9:00-10:00 | **Limitations + wrap-up** | No reset-during-traffic test, no mutated-RTL test of ARB2-8, PR5 has no negative test. What would be next. |
+| 9:00-10:00 | **Limitations + wrap-up** | No reset-during-traffic test; SDT PR5, sSDT PR1/PR2 and the provided APB checker have no negative test. What would be next. |
 
 ## Questions to be ready for
 
@@ -36,7 +36,7 @@ Everyone in the group should be able to answer for any part. Use the real result
 * *Reference model vs scoreboard?* Model computes the expected result, scoreboard compares; separated for maintenance and reuse.
 * *Why can the arbitration not be checked by the scoreboard?* TLM abstracts time and the monitor reports after the ack; arbitration needs pin level timing -> assertion style checker with the register model.
 * *No SVA in cocotb: how did you do assertions?* Coroutines sampling at `RisingEdge` + `ReadOnly`, reporting through a `passed` flag asserted in check/report phase.
-* *How do you know the checkers themselves are right?* Negative tests (forced violations), Python model of the RTL incl. a broken arbiter, ref model against the CRC-8/SMBUS test vector. Known gap: no mutated RTL for ARB2-8.
+* *How do you know the checkers themselves are right?* Inverse tests as the lectures recommend: mutated RTL, one bug per checker (ARB1-ARB7 and a wrong CRC polynomial), a faulty reference model for the scoreboard, forced protocol violations; every checker passes the correct RTL and fails its mutant. Ref model also checked against the CRC-8/SMBUS test vector.
 
 **Design**
 * *What does the CRC cover?* `{addr, data}`, polynomial 0x07, MSB first; `0x6a` for `{0x01, 0xcb}` as in the assignment waveform.

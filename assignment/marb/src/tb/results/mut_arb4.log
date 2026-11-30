@@ -1,0 +1,416 @@
+make COCOTB_TEST_MODULES=tests.cl_marb_prio_sweep_test WAVES=1
+make[1]: Entering directory '/home/student/repo/assignment/marb/src/tb'
+rm -f /home/student/repo/assignment/marb/src/tb/sim_build_mut_arb4/results.xml
+"make" -f Makefile /home/student/repo/assignment/marb/src/tb/sim_build_mut_arb4/results.xml
+make[2]: Entering directory '/home/student/repo/assignment/marb/src/tb'
+/usr/local/bin/iverilog -o sim_build_mut_arb4/sim.vvp -s mem_arb_wrapper -g2012 -Pmem_arb_wrapper.ADDR_WIDTH=8 -Pmem_arb_wrapper.DATA_WIDTH=8 -f sim_build_mut_arb4/cmds.f -I/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4 -s cocotb_iverilog_dump  /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/pkg_mem_arb_types.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/priority_sel.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/single_sort.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/mem_arb.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/mem_arb_wrapper.sv /home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/crc8.sv sim_build_mut_arb4/cocotb_iverilog_dump.v
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:120: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/crc8.sv:22: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/crc8.sv:22: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:148: warning: A for statement must use the index (i) in the condition expression to be synthesized in an always_comb process.
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:163: warning: A for statement must use the index (i) in the condition expression to be synthesized in an always_comb process.
+/home/student/repo/assignment/marb/src/tb/../rtl_mut_arb4/apb_config_if.sv:68: warning: A for statement must use the index (i) in the condition expression to be synthesized in an always_ff process.
+rm -f /home/student/repo/assignment/marb/src/tb/sim_build_mut_arb4/results.xml
+COCOTB_TEST_MODULES=tests.cl_marb_prio_sweep_test COCOTB_TESTCASE= COCOTB_TEST_FILTER= COCOTB_TOPLEVEL=mem_arb_wrapper TOPLEVEL_LANG=verilog \
+         /usr/local/bin/vvp -M /home/student/repo/.venv/lib/python3.12/site-packages/cocotb/libs -m libcocotbvpi_icarus   sim_build_mut_arb4/sim.vvp  -fst 
+     -.--ns INFO     gpi                                ..mbed/gpi_embed.cpp:93   in _embed_init_python              Using Python 3.12.4 interpreter at /home/student/repo/.venv/bin/python3
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:79   in gpi_print_registered_impl       VPI registered
+     0.00ns INFO     cocotb                             Running on Icarus Verilog version 12.0 (stable)
+     0.00ns INFO     cocotb                             Seeding Python random module with 1796065108
+     0.00ns INFO     cocotb                             Initialized cocotb v2.0.0 from /home/student/repo/.venv/lib/python3.12/site-packages/cocotb
+     0.00ns INFO     cocotb                             Running tests
+     0.00ns INFO     cocotb.regression                  running tests.cl_marb_prio_sweep_test.cl_marb_prio_sweep_test (1/1)
+                                                            Directed test sweeping the register configurations (all priority orderings, ties and value ranges)
+     0.00ns INFO     ..c/tb/cl_marb_tb_base_test.py(66) [uvm_test_top]: Start build_phase() -> MARB base test
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(108) [uvm_test_top]: DUT parameters: ADDR_WIDTH = 8, DATA_WIDTH = 8
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(162) [uvm_test_top]: End build_phase() -> MARB base test
+     0.00ns INFO     ..arb/src/tb/cl_marb_tb_env.py(50) [uvm_test_top.marb_tb_env]: Start build_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(172) [uvm_test_top.marb_tb_env]: End build_phase() -> MARB env
+     0.00ns INFO     ..marb_tb_virtual_sequencer.py(41) [uvm_test_top.marb_tb_env.virtual_sequencer]: Start build_phase() -> MARB virtual sequencer
+     0.00ns INFO     ..marb_tb_virtual_sequencer.py(51) [uvm_test_top.marb_tb_env.virtual_sequencer]: End build_phase() -> MARB virtual sequencer
+     0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(46) [uvm_test_top.marb_tb_env.apb_agent]: Start build_phase() -> APB agent
+     0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(82) [uvm_test_top.marb_tb_env.apb_agent]: End build_phase() -> APB agent
+     0.00ns INFO     ..tb/uvc/apb/cl_apb_monitor.py(31) [uvm_test_top.marb_tb_env.apb_agent.monitor]: Start build_phase() -> APB monitor
+     0.00ns INFO     ..tb/uvc/apb/cl_apb_monitor.py(40) [uvm_test_top.marb_tb_env.apb_agent.monitor]: End build_phase() -> APB monitor
+     0.00ns INFO     ..vc/apb/cl_apb_base_driver.py(33) [uvm_test_top.marb_tb_env.apb_agent.driver]: Start build_phase() -> APB driver
+     0.00ns INFO     ..vc/apb/cl_apb_base_driver.py(42) [uvm_test_top.marb_tb_env.apb_agent.driver]: End build_phase() -> APB driver
+     0.00ns INFO     ../uvc/apb/cl_apb_sequencer.py(13) [uvm_test_top.marb_tb_env.apb_agent.sequencer]: Start build_phase() -> APB sequencer
+     0.00ns INFO     ../uvc/apb/cl_apb_sequencer.py(18) [uvm_test_top.marb_tb_env.apb_agent.sequencer]: End build_phase() -> APB sequencer
+     0.00ns INFO     ..b/uvc/apb/cl_apb_coverage.py(14) [uvm_test_top.marb_tb_env.apb_agent.coverage]: Start build_phase() -> APB coverage
+     0.00ns INFO     ..b/uvc/apb/cl_apb_coverage.py(23) [uvm_test_top.marb_tb_env.apb_agent.coverage]: End build_phase() -> APB coverage
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(52) [uvm_test_top.marb_tb_env.sdt_cif0_agent]: Start build_phase() -> SDT agent
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(86) [uvm_test_top.marb_tb_env.sdt_cif0_agent]: End build_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(40) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Start build_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(58) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: End build_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(27) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Start build_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(41) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: End build_phase() -> SDT driver
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(12) [uvm_test_top.marb_tb_env.sdt_cif0_agent.sequencer]: Start build_phase() -> SDT sequencer
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(15) [uvm_test_top.marb_tb_env.sdt_cif0_agent.sequencer]: End build_phase() -> SDT sequencer
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(17) [uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage]: Start build_phase() -> SDT coverage
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(30) [uvm_test_top.marb_tb_env.sdt_cif0_agent.coverage]: End build_phase() -> SDT coverage
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(52) [uvm_test_top.marb_tb_env.sdt_cif1_agent]: Start build_phase() -> SDT agent
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(86) [uvm_test_top.marb_tb_env.sdt_cif1_agent]: End build_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(40) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Start build_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(58) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: End build_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(27) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Start build_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(41) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: End build_phase() -> SDT driver
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(12) [uvm_test_top.marb_tb_env.sdt_cif1_agent.sequencer]: Start build_phase() -> SDT sequencer
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(15) [uvm_test_top.marb_tb_env.sdt_cif1_agent.sequencer]: End build_phase() -> SDT sequencer
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(17) [uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage]: Start build_phase() -> SDT coverage
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(30) [uvm_test_top.marb_tb_env.sdt_cif1_agent.coverage]: End build_phase() -> SDT coverage
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(52) [uvm_test_top.marb_tb_env.sdt_cif2_agent]: Start build_phase() -> SDT agent
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(86) [uvm_test_top.marb_tb_env.sdt_cif2_agent]: End build_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(40) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Start build_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(58) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: End build_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(27) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Start build_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(41) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: End build_phase() -> SDT driver
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(12) [uvm_test_top.marb_tb_env.sdt_cif2_agent.sequencer]: Start build_phase() -> SDT sequencer
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(15) [uvm_test_top.marb_tb_env.sdt_cif2_agent.sequencer]: End build_phase() -> SDT sequencer
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(17) [uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage]: Start build_phase() -> SDT coverage
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(30) [uvm_test_top.marb_tb_env.sdt_cif2_agent.coverage]: End build_phase() -> SDT coverage
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(52) [uvm_test_top.marb_tb_env.sdt_mif_agent]: Start build_phase() -> SDT agent
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(86) [uvm_test_top.marb_tb_env.sdt_mif_agent]: End build_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(40) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Start build_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(58) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: End build_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(27) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Start build_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(41) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: End build_phase() -> SDT driver
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(12) [uvm_test_top.marb_tb_env.sdt_mif_agent.sequencer]: Start build_phase() -> SDT sequencer
+     0.00ns INFO     ../uvc/sdt/cl_sdt_sequencer.py(15) [uvm_test_top.marb_tb_env.sdt_mif_agent.sequencer]: End build_phase() -> SDT sequencer
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(17) [uvm_test_top.marb_tb_env.sdt_mif_agent.coverage]: Start build_phase() -> SDT coverage
+     0.00ns INFO     ..b/uvc/sdt/cl_sdt_coverage.py(30) [uvm_test_top.marb_tb_env.sdt_mif_agent.coverage]: End build_phase() -> SDT coverage
+     0.00ns INFO     ..tb/uvc/ssdt/cl_ssdt_agent.py(49) [uvm_test_top.marb_tb_env.ssdt_crc_agent]: Building Agent ssdt_crc_agent...
+     0.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(22) [uvm_test_top.marb_tb_env.scoreboard]: Start build_phase() -> Scoreboard
+     0.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(40) [uvm_test_top.marb_tb_env.scoreboard]: End build_phase() -> Scoreboard
+     0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(85) [uvm_test_top.marb_tb_env.apb_agent]: Start connect_phase() -> APB agent
+     0.00ns INFO     ..c/tb/uvc/apb/cl_apb_agent.py(99) [uvm_test_top.marb_tb_env.apb_agent]: End connect_phase() -> APB agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(61) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Start connect_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(64) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: End connect_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(44) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Start connect_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: End connect_phase() -> SDT driver
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_cif0_agent]: Start connect_phase() -> SDT agent
+     0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_cif0_agent]: End connect_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(61) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Start connect_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(64) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: End connect_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(44) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Start connect_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: End connect_phase() -> SDT driver
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_cif1_agent]: Start connect_phase() -> SDT agent
+     0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_cif1_agent]: End connect_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(61) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Start connect_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(64) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: End connect_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(44) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Start connect_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: End connect_phase() -> SDT driver
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_cif2_agent]: Start connect_phase() -> SDT agent
+     0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_cif2_agent]: End connect_phase() -> SDT agent
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(61) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Start connect_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(64) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: End connect_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(44) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Start connect_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(47) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: End connect_phase() -> SDT driver
+     0.00ns INFO     ..c/tb/uvc/sdt/cl_sdt_agent.py(89) [uvm_test_top.marb_tb_env.sdt_mif_agent]: Start connect_phase() -> SDT agent
+     0.00ns INFO     ../tb/uvc/sdt/cl_sdt_agent.py(102) [uvm_test_top.marb_tb_env.sdt_mif_agent]: End connect_phase() -> SDT agent
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(175) [uvm_test_top.marb_tb_env]: Start connect_phase() -> MARB env
+     0.00ns INFO     ..rb/src/tb/cl_marb_tb_env.py(201) [uvm_test_top.marb_tb_env]: End connect_phase() -> MARB env
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(165) [uvm_test_top]: Start connect_phase() -> MARB base test
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(208) [uvm_test_top]: End connect_phase() -> MARB base test
+     0.00ns INFO     ..tb/uvc/apb/cl_apb_monitor.py(43) [uvm_test_top.marb_tb_env.apb_agent.monitor]: Start run_phase() -> APB monitor
+     0.00ns INFO     ..vc/apb/cl_apb_base_driver.py(50) [uvm_test_top.marb_tb_env.apb_agent.driver]: Start run_phase() -> APB driver
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(67) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Start run_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(75) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: End run_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(55) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Start run_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(63) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: End run_phase() -> SDT driver
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(67) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Start run_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(75) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: End run_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(55) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Start run_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(63) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: End run_phase() -> SDT driver
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(67) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Start run_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(75) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: End run_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(55) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Start run_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(63) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: End run_phase() -> SDT driver
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(67) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Start run_phase() -> SDT monitor
+     0.00ns INFO     ..tb/uvc/sdt/cl_sdt_monitor.py(75) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: End run_phase() -> SDT monitor
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(55) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Start run_phase() -> SDT driver
+     0.00ns INFO     ..vc/sdt/cl_sdt_base_driver.py(63) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: End run_phase() -> SDT driver
+     0.00ns INFO     ..t/marb/src/tb/cl_marb_scb.py(43) [uvm_test_top.marb_tb_env.scoreboard]: Start run_phase() -> Scoreboard
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(211) [uvm_test_top]: Start run_phase() -> MARB base test
+     0.00ns INFO     ../tb/cl_marb_tb_base_test.py(215) [uvm_test_top]: clock started
+     0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif0_agent.driver]: Base driver - flushing_queue task
+     0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif1_agent.driver]: Base driver - flushing_queue task
+     0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_cif2_agent.driver]: Base driver - flushing_queue task
+     0.00ns INFO     ..c/sdt/cl_sdt_base_driver.py(112) [uvm_test_top.marb_tb_env.sdt_mif_agent.driver]: Base driver - flushing_queue task
+     4.00ns INFO     ../tb/cl_marb_tb_base_test.py(231) [uvm_test_top]: Waiting for reset
+    84.00ns INFO     ../tb/cl_marb_tb_base_test.py(238) [uvm_test_top]: Reset Done
+    84.00ns INFO     ../tb/cl_marb_tb_base_test.py(218) [uvm_test_top]: End run_phase() -> MARB base test
+[cl_marb_timing_checker] ARB4 violated at 268.0 ns: wr_data of CIF0 is 00000001, MIF wr_data is 11111110
+   272.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #69: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 17, data = 1
+   272.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #69: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 17, data = 254
+   272.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 17, data = 254, crc = 182, expected ref_model_item : access = AccessType.WR, addr = 17, data = 1, crc = 69
+[cl_marb_timing_checker] ARB4 violated at 280.0 ns: wr_data of CIF1 is 00000010, MIF wr_data is 11111101
+   284.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #72: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 34, data = 2
+   284.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #72: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 34, data = 253
+   284.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 34, data = 253, crc = 121, expected ref_model_item : access = AccessType.WR, addr = 34, data = 2, crc = 138
+[cl_marb_timing_checker] ARB4 violated at 292.0 ns: wr_data of CIF2 is 00000011, MIF wr_data is 11111100
+   296.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #75: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 51, data = 3
+   296.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #75: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 51, data = 252
+   296.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 51, data = 252, crc = 60, expected ref_model_item : access = AccessType.WR, addr = 51, data = 3, crc = 207
+[cl_marb_timing_checker] ARB4 violated at 400.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+   404.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #102: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+   404.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #102: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+   404.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 412.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+   416.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #105: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+   416.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #105: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+   416.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 424.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+   428.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #108: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+   428.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #108: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+   428.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 520.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+   524.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #132: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+   524.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #132: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+   524.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 532.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+   536.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #135: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+   536.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #135: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+   536.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 544.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+   548.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #138: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+   548.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #138: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+   548.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 640.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+   644.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #162: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+   644.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #162: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+   644.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 652.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+   656.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #165: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+   656.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #165: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+   656.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 664.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+   668.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #168: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+   668.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #168: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+   668.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 760.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+   764.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #192: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+   764.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #192: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+   764.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 772.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+   776.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #195: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+   776.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #195: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+   776.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 784.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+   788.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #198: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+   788.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #198: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+   788.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 880.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+   884.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #222: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+   884.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #222: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+   884.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 892.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+   896.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #225: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+   896.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #225: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+   896.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 904.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+   908.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #228: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+   908.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #228: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+   908.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1000.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  1004.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #252: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1004.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #252: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  1004.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 1012.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  1016.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #255: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1016.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #255: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  1016.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1024.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  1028.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #258: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1028.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #258: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  1028.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 1120.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  1124.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #282: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1124.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #282: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  1124.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 1132.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  1136.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #285: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1136.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #285: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  1136.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1144.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  1148.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #288: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1148.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #288: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  1148.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 1240.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  1244.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #312: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1244.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #312: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  1244.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 1252.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  1256.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #315: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1256.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #315: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  1256.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1264.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  1268.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #318: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1268.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #318: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  1268.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 1360.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  1364.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #342: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1364.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #342: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  1364.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1372.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  1376.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #345: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1376.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #345: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  1376.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 1384.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  1388.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #348: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1388.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #348: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  1388.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 1480.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  1484.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #372: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1484.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #372: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  1484.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 1492.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  1496.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #375: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1496.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #375: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  1496.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 1504.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  1508.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #378: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1508.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #378: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  1508.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1600.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  1604.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #402: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1604.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #402: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  1604.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 1612.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  1616.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #405: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1616.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #405: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  1616.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1624.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  1628.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #408: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1628.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #408: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  1628.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 1720.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  1724.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #432: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1724.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #432: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  1724.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 1732.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  1736.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #435: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1736.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #435: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  1736.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1744.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  1748.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #438: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1748.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #438: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  1748.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 1840.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  1844.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #462: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1844.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #462: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  1844.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 1852.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  1856.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #465: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1856.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #465: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  1856.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1864.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  1868.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #468: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1868.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #468: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  1868.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 1960.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  1964.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #492: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  1964.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #492: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  1964.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 1972.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  1976.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #495: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  1976.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #495: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  1976.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 1984.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  1988.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #498: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  1988.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #498: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  1988.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 2080.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  2084.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #522: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  2084.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #522: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  2084.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 2092.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  2096.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #525: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  2096.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #525: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  2096.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 2104.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  2108.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #528: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  2108.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #528: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  2108.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 2200.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  2204.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #552: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  2204.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #552: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  2204.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 2212.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  2216.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #555: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  2216.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #555: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  2216.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 2224.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  2228.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #558: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  2228.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #558: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  2228.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 2320.0 ns: wr_data of CIF0 is 10101010, MIF wr_data is 01010101
+  2324.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #582: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 170
+  2324.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #582: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 64, data = 85
+  2324.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 64, data = 85, crc = 247, expected ref_model_item : access = AccessType.WR, addr = 64, data = 170, crc = 4
+[cl_marb_timing_checker] ARB4 violated at 2332.0 ns: wr_data of CIF1 is 10111011, MIF wr_data is 01000100
+  2336.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #585: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 187
+  2336.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #585: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 65, data = 68
+  2336.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 65, data = 68, crc = 149, expected ref_model_item : access = AccessType.WR, addr = 65, data = 187, crc = 102
+[cl_marb_timing_checker] ARB4 violated at 2344.0 ns: wr_data of CIF2 is 11001100, MIF wr_data is 00110011
+  2348.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #588: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 204
+  2348.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #588: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 66, data = 51
+  2348.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 66, data = 51, crc = 232, expected ref_model_item : access = AccessType.WR, addr = 66, data = 204, crc = 27
+[cl_marb_timing_checker] ARB4 violated at 2416.0 ns: wr_data of CIF0 is 00001010, MIF wr_data is 11110101
+  2420.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif0_agent.monitor]: Monitor transaction end #606: uvm_test_top.marb_tb_env.sdt_cif0_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 81, data = 10
+  2420.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #606: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 81, data = 245
+  2420.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 81, data = 245, crc = 220, expected ref_model_item : access = AccessType.WR, addr = 81, data = 10, crc = 47
+[cl_marb_timing_checker] ARB4 violated at 2428.0 ns: wr_data of CIF1 is 00001011, MIF wr_data is 11110100
+  2432.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif1_agent.monitor]: Monitor transaction end #609: uvm_test_top.marb_tb_env.sdt_cif1_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 82, data = 11
+  2432.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #609: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 82, data = 244
+  2432.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 82, data = 244, crc = 228, expected ref_model_item : access = AccessType.WR, addr = 82, data = 11, crc = 23
+[cl_marb_timing_checker] ARB4 violated at 2440.0 ns: wr_data of CIF2 is 00001100, MIF wr_data is 11110011
+  2444.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_cif2_agent.monitor]: Monitor transaction end #612: uvm_test_top.marb_tb_env.sdt_cif2_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 83, data = 12
+  2444.00ns INFO     ..b/uvc/sdt/cl_sdt_monitor.py(108) [uvm_test_top.marb_tb_env.sdt_mif_agent.monitor]: Monitor transaction end #612: uvm_test_top.marb_tb_env.sdt_mif_agent.monitorsdt_mon_item : access = AccessType.WR, addr = 83, data = 243
+  2444.00ns ERROR    ..t/marb/src/tb/cl_marb_scb.py(59) [uvm_test_top.marb_tb_env.scoreboard]: Mismatch: DUT mif_crc_item : access = AccessType.WR, addr = 83, data = 243, crc = 228, expected ref_model_item : access = AccessType.WR, addr = 83, data = 12, crc = 23
+  2464.00ns WARNING  ..eep_test.cl_marb_prio_sweep_test MARB timing checker failed: {'ARB1': 0, 'ARB3': 0, 'ARB4': 57, 'ARB5': 0, 'ARB6': 0, 'ARB7': 0, 'ARB8': 0}
+                                                        assert False
+                                                         +  where False = <cl_marb_timing_checker.cl_marb_timing_checker object at 0x7884545c1340>.passed
+                                                         +    where <cl_marb_timing_checker.cl_marb_timing_checker object at 0x7884545c1340> = uvm_test_top.marb_tb_env.timing_checker
+                                                        Traceback (most recent call last):
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/extension_classes.py", line 42, in test_obj
+                                                            await uvm_root().run_test(
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/s13_uvm_component.py", line 480, in run_test
+                                                            self.running_phase.traverse(self.uvm_test_top)
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/s09_phasing.py", line 65, in traverse
+                                                            cls.traverse(child)
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/s09_phasing.py", line 63, in traverse
+                                                            cls.execute(comp)  # first we execute this node then its children
+                                                            ^^^^^^^^^^^^^^^^^
+                                                          File "/home/student/repo/.venv/lib/python3.12/site-packages/pyuvm/s09_phasing.py", line 44, in execute
+                                                            method()
+                                                          File "/home/student/repo/assignment/marb/src/tb/cl_marb_tb_env.py", line 236, in check_phase
+                                                            assert self.timing_checker.passed, f"MARB timing checker failed: {self.timing_checker.failures}"
+                                                        AssertionError: MARB timing checker failed: {'ARB1': 0, 'ARB3': 0, 'ARB4': 57, 'ARB5': 0, 'ARB6': 0, 'ARB7': 0, 'ARB8': 0}
+                                                        assert False
+                                                         +  where False = <cl_marb_timing_checker.cl_marb_timing_checker object at 0x7884545c1340>.passed
+                                                         +    where <cl_marb_timing_checker.cl_marb_timing_checker object at 0x7884545c1340> = uvm_test_top.marb_tb_env.timing_checker
+  2464.00ns WARNING  cocotb.regression                  tests.cl_marb_prio_sweep_test.cl_marb_prio_sweep_test failed
+  2464.00ns INFO     cocotb.regression                  ***************************************************************************************************************
+                                                        ** TEST                                                   STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        ***************************************************************************************************************
+                                                        ** tests.cl_marb_prio_sweep_test.cl_marb_prio_sweep_test   FAIL        2464.00           8.99        274.16  **
+                                                        ***************************************************************************************************************
+                                                        ** TESTS=1 PASS=0 FAIL=1 SKIP=0                                        2464.00           8.99        274.05  **
+                                                        ***************************************************************************************************************
+FST info: dumpfile sim_build_mut_arb4/mem_arb_wrapper.fst opened for output.
+make[2]: *** [/home/student/repo/.venv/lib/python3.12/site-packages/cocotb_tools/makefiles/simulators/Makefile.icarus:67: /home/student/repo/assignment/marb/src/tb/sim_build_mut_arb4/results.xml] Error 1
+make[2]: Leaving directory '/home/student/repo/assignment/marb/src/tb'
+make[1]: *** [/home/student/repo/.venv/lib/python3.12/site-packages/cocotb_tools/makefiles/Makefile.inc:17: sim] Error 2
+make[1]: Leaving directory '/home/student/repo/assignment/marb/src/tb'
+make: *** [Makefile:99: cl_marb_prio_sweep_test] Error 2

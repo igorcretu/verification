@@ -1,0 +1,10 @@
+date:      2026-11-30T18:50:51Z
+git:       325a078
+python:    Python 3.12.3
+simulator: Icarus Verilog version 12.0 (stable) (v12_0)
+cocotb                    2.0.0
+PyBoolector               3.2.4.20240823.1
+pyucis                    0.1.5
+pyuvm                     4.0.1
+pyvsc                     0.8.8.8445254032
+fixed seed for all runs (SEED): none, every run is seeded randomly

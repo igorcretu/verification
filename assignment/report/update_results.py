@@ -189,6 +189,9 @@ for l in read("summary.txt").splitlines():
     p = l.split()
     if len(p) >= 2 and not l.startswith("merged"):
         summ[p[0]] = p[1]
+functional = {n: v for n, v in summ.items() if v in ("PASS", "FAIL")}
+inverse = {n: v for n, v in summ.items() if v in ("DETECTED", "MISSED")}
+assert all(v == "DETECTED" for v in inverse.values()), f"inverse tests which were not detected: {inverse}"
 rows = ["| Test (run name) | Purpose | Result | Transactions compared | Arbitrations checked |", "|---|---|---|---|---|"]
 
 
@@ -207,20 +210,25 @@ row("random_long", "cl_marb_random_long_test", "A4, 40 configurations")
 row("random_small", "cl_marb_random_test", "A4, 2 configurations")
 row("random_medium", "cl_marb_random_test", "A4, 10 configurations")
 row("random_large", "cl_marb_random_test", "A4, 60 configurations")
+rows.append("| neg_test (cl_marb_neg_test) | negative test: aborted request (ARB8) and sSDT PR3 | PASS | - | - |")
 viol = len(re.findall(r"violated", read("sdt_checker.log")))
 rows.append(f"| sdt_checker (cl_marb_sdt_checker_test) | negative test of the SDT checkers: {viol} violations of PR1-PR4 forced, all detected | PASS | - | - |")
 pr = sorted(n for n in summ if n.startswith("params_"))
 rows.append(f"| {len(pr)} x cl_marb_random_test | A8: ADDR_WIDTH in {{4, 8, 12}} x DATA_WIDTH in {{4, 8, 16}} | {'all PASS' if all(summ[n] == 'PASS' for n in pr) else 'CHECK'} | {sum(stats(n)['trans'] for n in pr)} | all |")
 row("dyn_default_prio", "cl_marb_dyn_default_prio_demo", "BUG-1: dynamic mode without a priority write")
 row("zero_prio_demo", "cl_marb_zero_prio_demo", "BUG-1: client with the priority 0")
-n_pass = sum(1 for v in summ.values() if v == "PASS")
-n_func = sum(1 for n in summ if not n.endswith("demo") and n not in ("dyn_default_prio",))
-n_total = len(summ)
+n_pass = sum(1 for v in functional.values() if v == "PASS")
+n_total = len(functional)
+n_inv = len(inverse)
+import glob as _glob
+n_cov = len(_glob.glob(os.path.join(RES, "*_cov.xml")))
 func_trans = sum(stats(n)["trans"] for n in summ if summ[n] == "PASS" and stats(n)["trans"])
 span("Environment:", "**Finding BUG-1",
      f"Environment: the course container (Ubuntu 24.04, Icarus Verilog 12.0, Python 3.12.3) with the pinned packages cocotb 2.0.0, pyuvm 4.0.1, pyvsc 0.8.8 and PyBoolector. "
      f"`bash run_all.sh` ran {n_total} simulations: all {n_pass} functional runs passed ({func_trans} transactions compared by the scoreboard, no mismatch, no checker violation) "
-     f"and the two BUG-1 demos failed as intended. The same tests gave the same pass/fail results when they were also run natively with Icarus 13.0 and pyvsc 1.1.0. "
+     f"and the two BUG-1 demos failed as intended. In addition {n_inv} runs on mutated RTL or with a faulty reference model (section 10, A8.3) were all detected by the checkers. "
+     f"The same functional tests gave the same pass/fail results when they were also run natively with Icarus 13.0 and pyvsc 1.1.0. "
+     f"The versions and the seed of each run are stored in `results/versions.txt` and `results/summary.txt`. "
      f"The merged coverage is in `results/merged_report.txt`.\n\n" + "\n".join(rows))
 
 # ------------------------------------------------------------------ A8
@@ -230,13 +238,66 @@ line("1. **Coverage closure.**",
      "1. **Coverage closure.** After A4 the missing bins were the rare corner values of the CRC (data 0 and 0xFF), the disabled configuration and the priority corners (small runs), "
      "the width bins of the parameter coverage, and the bins listed in section 5. `cl_marb_prio_sweep_test` closes the register bins and all priority orderings and ties "
      "(all of `cp_prio0`, 80 % of `cp_prio1/2`); the large random run closes the SDT cross and the CRC bins; the width runs close the parameter coverage. "
-     f"**A8: Closed Coverage** (merge of all {n_total} runs, `results/merged_report.txt`): parameter {pct(g('covergroup_marb_param'))}, SDT `cg_fulltrans` {pct(g('covergroup_fulltrans'))}, "
+     f"**A8: Closed Coverage** (merge of the {n_cov} coverage databases, `results/merged_report.txt`): parameter {pct(g('covergroup_marb_param'))}, SDT `cg_fulltrans` {pct(g('covergroup_fulltrans'))}, "
      f"sSDT `cg_ssdt` {pct(g('covergroup_ssdt'))}, register covergroup {pct(g('covergroup_marb_reg'))}, SDT `cg_delays` {pct(g('covergroup_delays'))}. "
      "The remaining bins are not closable: `cross_enable_mode` for enable == 0 (the guard of `cp_mode`, section 4), the `min` bins of `cp_prio1/2` (RTL BUG-1, only reachable by the failing demo tests) "
      "and `cg_delays` bin 0 (latency of at least one cycle). They would be excluded in a coverage review, with this justification.")
 one_run = cov("params_8_8")["covergroup_marb_param"]["total"]
 line("5. **Parameter coverage.**",
      f"5. **Parameter coverage.** `covergroup_marb_param` (address and data width bins small, default, large, and their cross) is {pct(one_run)} in a single run and **{pct(g('covergroup_marb_param'))}** after merging the nine width runs.")
+
+
+# ------------------------------------------------------------------ A8.3 table
+def count(run, pattern):
+    return len(re.findall(pattern, read(f"{run}.log")))
+
+
+def det(run, pattern):
+    return f"{count(run, pattern)} reports"
+
+
+mut_rows = [
+    ("ARB1 priority order (DR09)", "mutant mut_arb1: static priority order reversed", "cl_marb_prio_sweep_test", "mut_arb1", r"ARB1 violated"),
+    ("ARB2 single acknowledge (DR08, `cl_marb_multi_ack_checker`)", "mutant mut_arb2: all CIFs acknowledged", "cl_marb_prio_sweep_test", "mut_arb2", r"ARB2 violated"),
+    ("ARB3 handshake (DR10)", "mutant mut_arb3: CIF ack without waiting for the MIF ack", "cl_marb_prio_sweep_test", "mut_arb3", r"ARB3 violated"),
+    ("ARB4 MIF shows the served CIF (DR03)", "mutant mut_arb4: inverted MIF write data", "cl_marb_prio_sweep_test", "mut_arb4", r"ARB4 violated"),
+    ("ARB5 no access while disabled (DR06)", "mutant mut_arb5: enable bit ignored", "cl_marb_pending_test", "mut_arb5", r"ARB5 violated"),
+    ("ARB6 no access without request", "mutant mut_arb6: access without any request", "cl_marb_minimal_test", "mut_arb6", r"ARB6 violated"),
+    ("ARB7 CRC valid with MIF ack (DR13)", "mutant mut_arb7: CRC valid only for reads", "cl_marb_minimal_test", "mut_arb7", r"ARB7 violated"),
+    ("Scoreboard, CRC8 (DR14), DUT side", "mutant mut_crc: CRC polynomial 0x09 instead of 0x07", "cl_marb_minimal_test", "mut_crc", r"Mismatch: DUT"),
+    ("Scoreboard, reference model side", "fault injected into the reference model (`MARB_INJECT_REF_FAULT=1`)", "cl_marb_minimal_test", "ref_fault", r"Mismatch: DUT"),
+]
+t_rows = ["| Assertion | Exercised by | Test | Result |", "|---|---|---|---|"]
+for a, how, test, run, pat in mut_rows:
+    t_rows.append(f"| {a} | {how} | {test} | detected, {det(run, pat)} |")
+sdt_n = len(re.findall(r"violated", read("sdt_checker.log")))
+t_rows.append(f"| ARB8 request not aborted (DR15) | CIF2 request withdrawn by the test | cl_marb_neg_test | detected, test passes |")
+t_rows.append(f"| SDT PR1-PR4 (`if_sdt_assert_check`) | violations forced on CIF1 | cl_marb_sdt_checker_test | detected, {sdt_n} reports |")
+t_rows.append("| sSDT PR3 (provided checker) | `crc_data` forced to a non-zero value while valid is low | cl_marb_neg_test | detected, test passes |")
+t_rows.append("| **Not exercised:** SDT PR5, sSDT PR1 and PR2, APB checker | PR5 and sSDT PR2 need an X value in a monitored signal, the SDT/sSDT monitors convert it with `int()` and the test would crash in the UVC; sSDT PR1 is checked in reset where the provided checker is stopped; the APB checker is provided | - | known gap |")
+span("**Checker verification (A8.3).**", "## 11 Check against the course guidelines",
+     "**Checker verification (A8.3).** Every row is a separate simulation in the course environment (`results/mut_*.log`, `results/ref_fault.log`). "
+     "A checker passes the correct RTL (zero violations in all functional runs) and fails the RTL with its bug. Other checks may also fire in the same run "
+     "(e.g. an inverted write data also gives scoreboard mismatches), the table shows the aimed checker.\n\n" + "\n".join(t_rows))
+
+# ------------------------------------------------------------------ guidelines
+g = [
+    ("Stimulus, coverage and checkers are independent of each other (LE05, LE12)", "Random sequences know nothing about coverage; checkers only observe pins or transactions; coverage is sampled separately from the register model."),
+    ("Random data is constrained to hit interesting cases (LE05, LE10)", "`dist` weights for the priority corner values, `if_then` implications, soft limits, knobs (`MARB_NUM_CONFIGS`, `MARB_MAX_TRANS`)."),
+    ("Results are reproducible: store versions, configuration and seed (LE10, LE14)", "`results/versions.txt` has the versions, `results/summary.txt` the seed of every run; `COCOTB_RANDOM_SEED=<seed>` repeats a run and `SEED=<seed> bash run_all.sh` seeds all runs."),
+    ("Verification environment is independent of the test; tests only select sequences (LE05, LE08)", "Tests override the base virtual sequence through the factory (`start_of_simulation_phase`); the environment is shared by all tests."),
+    ("ConfigDB only for sharing configuration objects; parameters stored in the configuration class (LE15)", "One configuration object per UVC in `cl_marb_tb_config`, nothing else in the ConfigDB; the DUT widths are read once and stored with `set_widths`."),
+    ("No sequence refers directly to a UVC sequencer, use the virtual sequencer; the UVC sequence library stays generic (LE08, LE09)", "The virtual sequences use the handles of the virtual sequencer; DUT specific sequences are in the testbench, the UVC sequences are reused."),
+    ("Reference model: function only, no timing; scoreboard architecturally separate (LE12, LE13)", "`cl_marb_ref_model` only computes the CRC8, `cl_marb_scb` compares; the arbitration is checked by pin level checkers."),
+    ("Always do inverse testing: invalidate the RTL or the reference model and check that the scoreboard fails (LE15)", "`mut_crc`, `mut_arb4` and `ref_fault` (section 10)."),
+    ("Validate the coverage with known data; sample at the right time; guard the coverpoints (LE11)", "`tools/pyvsc_unit_check.py` (known samples, guards, cross); sampling after the stimuli of each configuration; `iff` guards of the assignment."),
+    ("Handle unhit bins: better stimulus first, exclusions only as last resort and justified (LE11, LE14, LE15)", "Sections 4, 5 and 10: each unclosed bin is analysed (guard of the cross, BUG-1, latency of at least one cycle)."),
+    ("Verification plan in the sVP format, mapping requirements to coverage and checkers (LE14)", "`marb_svp.csv`: 28 entries with the columns of the template; every checker and covergroup named exists in the testbench."),
+    ("Hand-in: PDF max 15 pages, one section per task, who did what, code runs in Docker, coverage reports, plan (LE16, LE17)", "The report is organised by task; the code, the results and the plan are in the package built by `prepare_submission.py`; all simulations were run in the course container."),
+]
+span("## 11 Check against the course guidelines", "## 12 Tricky",
+     "## 11 Check against the course guidelines\n\nThe guidelines of the lectures were collected from the slides and compared with the testbench:\n\n| Guideline (lecture) | In this assignment |\n|---|---|\n"
+     + "\n".join(f"| {a} | {b} |" for a, b in g))
 
 open(REPORT, "w", encoding="utf-8", newline="").write(text)
 print(f"report.md updated from {RES}")

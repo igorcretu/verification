@@ -26,7 +26,7 @@ RESULTS = os.path.join(TB, "results")
 REPORT_DIR = os.path.join(HERE, "report")
 
 IGNORE = shutil.ignore_patterns(
-    "__pycache__", "*.pyc", "sim_build*", "results", ".venv", "*.vcd", "*.fst", "results.xml", ".pytest_cache",
+    "__pycache__", "*.pyc", "sim_build*", "rtl_mut_*", "results", ".venv", "*.vcd", "*.fst", "results.xml", ".pytest_cache",
 )
 
 README = """# 02207 Verification of Digital Systems - Memory Arbiter assignment

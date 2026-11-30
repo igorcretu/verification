@@ -2,6 +2,7 @@ import cocotb
 from pyuvm import ConfigDB, uvm_env
 
 from cl_marb_mif_crc_connector import cl_marb_mif_crc_connector
+from cl_marb_multi_ack_checker import cl_marb_multi_ack_checker
 from cl_marb_ref_model import cl_marb_ref_model
 from cl_marb_scb import cl_marb_scb
 from cl_marb_tb_reg_model import cl_marb_tb_reg_model
@@ -43,6 +44,7 @@ class cl_marb_tb_env(uvm_env):
         self.assert_check_sdt  = []
         self.assert_check_ssdt = None
         self.timing_checker    = None
+        self.multi_ack_checker = None
 
     def build_phase(self):
         self.logger.info("Start build_phase() -> MARB env")
@@ -153,6 +155,11 @@ class cl_marb_tb_env(uvm_env):
             vif = self.cfg.ssdt_crc_cfg.vif,
         )
 
+        # Multiple acknowledge checker (A8.2)
+        self.multi_ack_checker = cl_marb_multi_ack_checker(
+            cif_vifs = [cif_cfg.vif for cif_cfg in self.cfg.cif_cfgs],
+        )
+
         # Timing checker for the arbitration
         self.timing_checker = cl_marb_timing_checker(
             cif_vifs = [cif_cfg.vif for cif_cfg in self.cfg.cif_cfgs],
@@ -216,7 +223,8 @@ class cl_marb_tb_env(uvm_env):
             assert_check.check_assertions()
         cocotb.start_soon(self.assert_check_ssdt.check_assertions())
 
-        # Start timing checker
+        # Start multiple acknowledge checker and timing checker
+        self.multi_ack_checker.check_assertions()
         self.timing_checker.check_assertions()
 
     def check_phase(self):
@@ -224,6 +232,7 @@ class cl_marb_tb_env(uvm_env):
         for assert_check in self.assert_check_sdt:
             assert assert_check.passed, f"{assert_check.name} failed: {assert_check.failures}"
         assert self.assert_check_ssdt.passed, "sSDT IF assertions of the CRC interface failed"
+        assert self.multi_ack_checker.passed, f"Multiple acknowledge checker failed: {self.multi_ack_checker.failures}"
         assert self.timing_checker.passed, f"MARB timing checker failed: {self.timing_checker.failures}"
 
         self.logger.info(

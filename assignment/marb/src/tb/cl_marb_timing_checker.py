@@ -10,7 +10,7 @@ Checks:
                  clients requesting when the arbiter makes its selection. Static mode: CIF0 before
                  CIF1 before CIF2. Dynamic mode: highest priority value first, ties are resolved
                  in the order CIF0, CIF1, CIF2.
-    ARB2 (DR08): Two (or more) CIFs are never acknowledged in the same clock cycle.
+    (ARB2, DR08: two CIFs are never acknowledged in the same cycle, is checked by cl_marb_multi_ack_checker)
     ARB3 (DR10): The MIF closes a transaction with an acknowledge of exactly one client, and a
                  client is only acknowledged together with the MIF and while it requests.
     ARB4 (DR03): When the MIF acknowledges, rd, wr, address and write data of the MIF are the
@@ -71,7 +71,7 @@ class cl_marb_timing_checker:
         self.passed = True
 
         # Number of times each assertion failed
-        self.failures = {f"ARB{i}": 0 for i in range(1, 9)}
+        self.failures = {f"ARB{i}": 0 for i in range(1, 9) if i != 2}
 
         # Number of MIF transactions where the order of the arbitration was checked and not checked
         self.arbitrations_checked   = 0
@@ -178,10 +178,6 @@ class cl_marb_timing_checker:
             m_ack = _bit(self.mif_vif.ack)
             m_active = self._requesting(self.mif_vif)
 
-            # ARB2: Only one CIF acknowledged at a time
-            if sum(ack == 1 for ack in acks) > 1:
-                self._fail("ARB2", f"CIF acknowledges: {acks}")
-
             # ARB8: A request is held until it is acknowledged, it can not be aborted
             for cif, vif in enumerate(self.cif_vifs):
                 request = (str(vif.rd.value), str(vif.wr.value), str(vif.addr.value))
@@ -233,8 +229,7 @@ class cl_marb_timing_checker:
 
         # ARB6: The arbiter must only access the MIF when a client requests
         if not any(prev_req):
-            if self._ctrl_settled():
-                self._fail("ARB6", f"MIF accessed without requests, requests were {prev_req}")
+            self._fail("ARB6", f"MIF accessed without requests, requests were {prev_req}")
             return None
 
         # ARB5: Not accessing MIF when disabled
