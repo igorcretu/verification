@@ -34,8 +34,8 @@ class cl_marb_tb_config(uvm_object):
         self.ssdt_crc_cfg.is_active   = uvm_active_passive_enum.UVM_PASSIVE
         self.ssdt_crc_cfg.driver_type = ssdt.DriverType.CONSUMER
 
-        # The SDT UVC defaults to a width of 1. The widths are set to the DUT default, and are
-        # updated by the base test from the parameters of the DUT.
+        # The widths are set to the DUT default (8) and are updated by the base test from the
+        # parameters of the DUT.
         self.set_widths(addr_width = 8, data_width = 8)
         self.ssdt_crc_cfg.DATA_WIDTH = 8
 

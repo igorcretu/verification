@@ -30,7 +30,7 @@ The plan (28 entries) is in `assignment/marb_svp.csv`. It maps every design requ
 
 | UVC | Option | Default | Changed? |
 |---|---|---|---|
-| SDT | `ADDR_WIDTH`, `DATA_WIDTH` | 1 | Yes, 8 (read from the DUT parameters in A8). The width also sets the sequence item widths through a factory override |
+| SDT | `ADDR_WIDTH`, `DATA_WIDTH` | 8 (default of the provided UVC) | Set from the DUT parameters (A8); the width also sets the sequence item widths through a factory override |
 | SDT | `driver` (PRODUCER / CONSUMER) | None | Yes, PRODUCER for CIF0-2, CONSUMER for the MIF |
 | SDT | `is_active`, `vif` | ACTIVE, None | `vif` is set by the base test |
 | SDT | `num_consumer_seq` | None (infinite) | No, the consumer response sequence runs until the test stops it |
